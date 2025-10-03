@@ -30,6 +30,10 @@ export default function HoldingDetailPage({ params }: { params: { id: string } }
         </div>
       </PageHeader>
       
+      <div className="px-4 sm:px-6">
+        <p className="text-sm text-muted-foreground italic">&quot;{company.attributes.latestNews}&quot;</p>
+      </div>
+
       <div className="p-4 sm:p-6 space-y-8">
         <Card className="shadow-neu-inset dark:shadow-neu-dark-inset border-none bg-transparent">
           <CardHeader>
