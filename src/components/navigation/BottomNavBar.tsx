@@ -1,7 +1,7 @@
 "use client";
 
 import {
-  RectangleGrid2x2,
+  LayoutGrid,
   BarChartBig,
   FileText,
 } from "lucide-react";
@@ -13,7 +13,7 @@ const navItems = [
   {
     href: "/",
     label: "Collection",
-    icon: RectangleGrid2x2,
+    icon: LayoutGrid,
   },
   {
     href: "/analysis",

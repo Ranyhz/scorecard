@@ -1,7 +1,7 @@
 import { companies } from '@/data/company-data';
 import CompanyCard from '@/components/collection/CompanyCard';
 import PageHeader from '@/components/shared/PageHeader';
-import { RectangleGrid2x2 } from 'lucide-react';
+import { LayoutGrid } from 'lucide-react';
 
 export default function CollectionPage() {
   return (
@@ -9,7 +9,7 @@ export default function CollectionPage() {
       <PageHeader 
         title="Collection" 
         subtitle="Your calm, curated collection of businesses." 
-        icon={RectangleGrid2x2}
+        icon={LayoutGrid}
       />
       <div className="px-4 sm:px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
         {companies.map((company) => (
