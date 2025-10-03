@@ -1,3 +1,4 @@
+
 import type { Company } from '@/lib/types';
 import { getCompanyFinancials } from '@/ai/flows/get-company-financials';
 
@@ -56,8 +57,6 @@ const allCompanyData = [
     SPOT, MSCI, GTLB, DDOG, TOST, LIF, CRWD, PLTR, DASH, ASML, FICO
 ];
 
-const dailyChanges = [0.025, -0.018, 0.005, 0.031, -0.022, 0.011, -0.009, 0.002, -0.015, 0.028, 0.01, -0.005, 0.012, -0.008, 0.02, -0.01, 0.003, -0.001, 0.015, -0.013, 0.007, 0.01, -0.01, 0.02, -0.02, 0.005, 0.01, -0.01, 0.015, -0.005, 0.001, -0.002, 0.003, -0.004, 0.006, -0.007, 0.008, -0.009, 0.01, -0.011, 0.012, -0.013];
-const portfolioWeights = [0.1, 0.15, 0.12, 0.08, 0.11, 0.09, 0.07, 0.13, 0.08, 0.07, 0.05, 0.06, 0.04, 0.07, 0.03, 0.05, 0.02, 0.03, 0.04, 0.01, 0.02, 0.03, 0.01, 0.02, 0.03, 0.01, 0.02, 0.01, 0.03, 0.02, 0.01, 0.02, 0.03, 0.01, 0.02, 0.01, 0.03, 0.02, 0.01, 0.02, 0.01, 0.03];
 const holdingStatus = ["Yes", "Yes", "Yes", "Yes", "Yes", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No"];
 
 const sampleThesis: Record<string, string> = {
@@ -226,7 +225,7 @@ const processScorecardData = async (data: any) => {
 const mapJsonToCompany = async (data: any, index: number): Promise<Company> => {
     const { ticker } = data;
     const scorecardInfo = sampleScorecardData[ticker as keyof typeof sampleScorecardData] || { overallScore: 0, quickBlurb: ''};
-    
+    const financials = await getCompanyFinancials({ ticker });
     const processedScorecard = await processScorecardData(data);
 
     return {
@@ -234,8 +233,8 @@ const mapJsonToCompany = async (data: any, index: number): Promise<Company> => {
         ticker: ticker,
         companyName: data.companyName,
         logoId: `logo-${ticker.toLowerCase().replace(/[.()]/g, '')}`,
-        portfolioWeight: portfolioWeights[index] || 0,
-        dailyChange: dailyChanges[index] || 0,
+        portfolioWeight: financials.ytdChange || 0,
+        dailyChange: financials.price || 0,
         investmentThesis: sampleThesis[ticker as keyof typeof sampleThesis] || "No thesis available.",
         attributes: {
             holding: holdingStatus[index] || "No",
@@ -264,12 +263,12 @@ const mapJsonToCompany = async (data: any, index: number): Promise<Company> => {
 
 let companiesPromise: Promise<Company[]> | null = null;
 
-const loadCompanies = async () => {
+const loadCompanies = async (): Promise<Company[]> => {
     const mappedCompanies = await Promise.all(allCompanyData.map(mapJsonToCompany));
     return mappedCompanies;
 };
 
-export const getCompanies = () => {
+export const getCompanies = (): Promise<Company[]> => {
     if (!companiesPromise) {
         companiesPromise = loadCompanies();
     }
@@ -277,7 +276,7 @@ export const getCompanies = () => {
 }
 
 
-export const getCompanyById = async (id: string) => {
+export const getCompanyById = async (id: string): Promise<Company | undefined> => {
     const companies = await getCompanies();
     return companies.find(c => c.id === id);
 }
