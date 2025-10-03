@@ -29,7 +29,7 @@ export default function HoldingDetailPage({ params }: { params: { id: string } }
       setIsLoading(false);
     }
     loadData();
-  }, [params.id]);
+  }, [params]);
 
 
   if (isLoading || !company) {

@@ -24,7 +24,7 @@ export default function InvestmentThesisPage({ params }: { params: { id: string 
       setIsLoading(false);
     }
     loadData();
-  }, [params.id]);
+  }, [params]);
 
 
   if (isLoading || !company) {
