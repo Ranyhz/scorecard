@@ -1,7 +1,10 @@
+'use client';
+
+import { useState, useEffect } from 'react';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
-import { companies, getCompanyById } from '@/data/company-data';
+import { getCompanyById, type Company } from '@/data/company-data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import PageHeader from '@/components/shared/PageHeader';
 import BackButton from '@/components/shared/BackButton';
@@ -9,12 +12,84 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { FileText } from 'lucide-react';
+import { Skeleton } from '@/components/ui/skeleton';
 
 export default function HoldingDetailPage({ params }: { params: { id: string } }) {
-  const company = getCompanyById(params.id);
+  const [company, setCompany] = useState<Company | null>(null);
+  const [isLoading, setIsLoading] = useState(true);
 
-  if (!company) {
-    notFound();
+  useEffect(() => {
+    const loadData = async () => {
+      setIsLoading(true);
+      const companyData = await getCompanyById(params.id);
+      if (!companyData) {
+        notFound();
+      }
+      setCompany(companyData);
+      setIsLoading(false);
+    }
+    loadData();
+  }, [params.id]);
+
+
+  if (isLoading || !company) {
+    return (
+      <div>
+        <PageHeader title={<Skeleton className="h-8 w-48" />} subtitle={<Skeleton className="h-6 w-20" />}>
+          <div className="flex items-center gap-4">
+            <Skeleton className="h-10 w-36" />
+            <Skeleton className="h-10 w-10" />
+          </div>
+        </PageHeader>
+        
+        <div className="px-4 sm:px-6">
+          <Skeleton className="h-5 w-full max-w-2xl" />
+        </div>
+
+        <div className="p-4 sm:p-6 space-y-8">
+          <Card className="shadow-neu-inset dark:shadow-neu-dark-inset border-none bg-transparent">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-3">
+                <Skeleton className="w-10 h-10 rounded-full" />
+                <Skeleton className="h-7 w-48" />
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-6">
+              {[...Array(2)].map((_, i) => (
+                <div key={i}>
+                  {i > 0 && <Separator className="my-6" />}
+                  <Skeleton className="h-6 w-32 mb-4" />
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 text-sm">
+                    {[...Array(6)].map((_, j) => (
+                      <div key={j}>
+                        <Skeleton className="h-4 w-24 mb-1" />
+                        <Skeleton className="h-5 w-32" />
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </CardContent>
+          </Card>
+
+          <Card className="shadow-neu-inset dark:shadow-neu-dark-inset border-none bg-transparent">
+            <CardHeader>
+              <CardTitle><Skeleton className="h-7 w-32" /></CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 text-sm">
+                  {[...Array(8)].map((_, j) => (
+                      <div key={j}>
+                        <Skeleton className="h-4 w-24 mb-1" />
+                        <Skeleton className="h-5 w-32" />
+                      </div>
+                  ))}
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      </div>
+    );
   }
 
   const logo = PlaceHolderImages.find(img => img.id === company.logoId);
@@ -102,9 +177,3 @@ const MetricItem = ({ label, value }: { label: string; value: string }) => (
     <p className="font-semibold text-foreground">{value}</p>
   </div>
 );
-
-export async function generateStaticParams() {
-  return companies.map((company) => ({
-    id: company.id,
-  }));
-}

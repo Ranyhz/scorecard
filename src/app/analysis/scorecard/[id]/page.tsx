@@ -1,21 +1,79 @@
+'use client';
+
+import { useState, useEffect } from 'react';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { companies, getCompanyById } from '@/data/company-data';
+import { getCompanyById, type Company } from '@/data/company-data';
 import PageHeader from '@/components/shared/PageHeader';
 import BackButton from '@/components/shared/BackButton';
 import ScorePill from '@/components/analysis/ScorePill';
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { Separator } from '@/components/ui/separator';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { FileText } from 'lucide-react';
 import type { ScorecardMetric } from '@/lib/types';
+import { Skeleton } from '@/components/ui/skeleton';
 
 
 export default function ScorecardPage({ params }: { params: { id: string } }) {
-  const company = getCompanyById(params.id);
+  const [company, setCompany] = useState<Company | null>(null);
+  const [isLoading, setIsLoading] = useState(true);
 
-  if (!company) {
-    notFound();
+  useEffect(() => {
+    const loadData = async () => {
+      setIsLoading(true);
+      const companyData = await getCompanyById(params.id);
+      if (!companyData) {
+        notFound();
+      }
+      setCompany(companyData);
+      setIsLoading(false);
+    }
+    loadData();
+  }, [params.id]);
+
+
+  if (isLoading || !company) {
+    return (
+      <div>
+        <PageHeader title={<Skeleton className="h-8 w-48" />} subtitle={<Skeleton className="h-6 w-20" />}>
+          <div className="flex items-center gap-4">
+            <Skeleton className="h-10 w-28" />
+            <Skeleton className="h-10 w-10" />
+          </div>
+        </PageHeader>
+        
+        <div className="px-4 pb-6 sm:px-6 space-y-8">
+          <Card className="shadow-neu dark:shadow-neu-dark border-none rounded-2xl">
+            <CardContent className="p-6 flex flex-col items-center text-center">
+              <Skeleton className="w-32 h-32 rounded-full" />
+              <Skeleton className="h-4 w-24 mt-4" />
+              <Skeleton className="h-12 w-full max-w-xl mt-4" />
+            </CardContent>
+          </Card>
+
+          {[...Array(6)].map((_, i) => (
+            <Card key={i} className="shadow-neu-inset dark:shadow-neu-dark-inset border-none bg-transparent rounded-2xl">
+              <CardHeader>
+                <CardTitle><Skeleton className="h-6 w-32" /></CardTitle>
+              </CardHeader>
+              <CardContent>
+                <ul className="space-y-4">
+                  {[...Array(3)].map((_, j) => (
+                    <li key={j} className="flex justify-between items-center">
+                      <Skeleton className="h-4 w-24" />
+                      <div className="flex items-center gap-4">
+                        <Skeleton className="h-4 w-16" />
+                        <Skeleton className="h-6 w-20 rounded-full" />
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </div>
+    )
   }
 
   const { scorecardData } = company;
@@ -70,11 +128,4 @@ export default function ScorecardPage({ params }: { params: { id: string } }) {
       </div>
     </div>
   );
-}
-
-
-export async function generateStaticParams() {
-  return companies.map((company) => ({
-    id: company.id,
-  }));
 }

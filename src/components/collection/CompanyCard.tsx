@@ -1,20 +1,19 @@
 'use client';
 
-import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import type { Company } from '@/lib/types';
 import { getFirstPrincipleMetric } from '@/data/company-data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { cn } from '@/lib/utils';
-import { getStockPrice, type GetStockPriceOutput } from '@/ai/flows/get-stock-price';
 import { Skeleton } from '@/components/ui/skeleton';
 
 interface CompanyCardProps {
   company: Company;
 }
 
-const PriceData = ({ price, ytdChange }: GetStockPriceOutput) => {
+const PriceData = ({ price, ytdChange }: { price?: number; ytdChange?: number }) => {
+  if (price === undefined || ytdChange === undefined) return null;
   const isPositive = ytdChange >= 0;
   return (
     <div className="text-right">
@@ -33,25 +32,7 @@ const PriceData = ({ price, ytdChange }: GetStockPriceOutput) => {
 export default function CompanyCard({ company }: CompanyCardProps) {
   const firstPrincipleMetric = getFirstPrincipleMetric(company);
   const logo = PlaceHolderImages.find(img => img.id === company.logoId);
-  const [stockData, setStockData] = useState<GetStockPriceOutput | null>(null);
-  const [isLoading, setIsLoading] = useState(true);
-
-  useEffect(() => {
-    const fetchStockData = async () => {
-      try {
-        setIsLoading(true);
-        const data = await getStockPrice({ ticker: company.ticker });
-        setStockData(data);
-      } catch (error) {
-        console.error(`Failed to fetch stock price for ${company.ticker}`, error);
-        setStockData(null);
-      } finally {
-        setIsLoading(false);
-      }
-    };
-
-    fetchStockData();
-  }, [company.ticker]);
+  
 
   return (
     <Link href={`/collection/${company.id}`} className="group block">
@@ -77,14 +58,7 @@ export default function CompanyCard({ company }: CompanyCardProps) {
               )}
               <h2 className="text-lg font-semibold text-foreground truncate">{company.companyName}</h2>
             </div>
-            {isLoading ? (
-              <div className="space-y-2">
-                <Skeleton className="h-4 w-[60px]" />
-                <Skeleton className="h-4 w-[50px] ml-auto" />
-              </div>
-            ) : stockData ? (
-              <PriceData {...stockData} />
-            ) : null}
+            <PriceData price={company.dailyChange} ytdChange={company.portfolioWeight} />
           </div>
           <p className="mt-4 text-2xl font-bold text-primary truncate" title={firstPrincipleMetric}>
             {firstPrincipleMetric}

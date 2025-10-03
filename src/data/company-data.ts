@@ -1,5 +1,5 @@
-
 import type { Company } from '@/lib/types';
+import { getCompanyFinancials } from '@/ai/flows/get-company-financials';
 
 // This is a dynamic import that is not friendly to the browser.
 // We can fix this by using a different approach.
@@ -168,11 +168,67 @@ const sampleScorecardData = {
     "ASML": { overallScore: 0, quickBlurb: '' }, "FICO": { overallScore: 0, quickBlurb: '' }
 };
 
+const processScorecardData = async (data: any) => {
+    const financials = await getCompanyFinancials({ ticker: data.ticker });
+    
+    const scorecardData = {
+        ...data.scorecardData,
+        profitability: {
+            grossMargin: financials.grossMargin ? `${(financials.grossMargin * 100).toFixed(2)}%` : 'TBD',
+            operatingMargin: financials.operatingMargin ? `${(financials.operatingMargin * 100).toFixed(2)}%` : 'TBD',
+            netProfitMargin: financials.netProfitMargin ? `${(financials.netProfitMargin * 100).toFixed(2)}%` : 'TBD',
+        },
+        managementEffectiveness: {
+            returnOnEquity: financials.returnOnEquity ? `${(financials.returnOnEquity * 100).toFixed(2)}%` : 'TBD',
+            returnOnAssets: financials.returnOnAssets ? `${(financials.returnOnAssets * 100).toFixed(2)}%` : 'TBD',
+        },
+        financialHealth: {
+            currentRatio: financials.currentRatio ? financials.currentRatio.toFixed(2) : 'TBD',
+            debtToEquity: financials.debtToEquity ? financials.debtToEquity.toFixed(2) : 'TBD',
+        },
+        growth: {
+            quarterlyRevenueGrowthYOY: financials.quarterlyRevenueGrowthYOY ? `${(financials.quarterlyRevenueGrowthYOY * 100).toFixed(2)}%` : 'TBD',
+            quarterlyEarningsGrowthYOY: financials.quarterlyEarningsGrowthYOY ? `${(financials.quarterlyEarningsGrowthYOY * 100).toFixed(2)}%` : 'TBD',
+        },
+        valuation: {
+            trailingPE: financials.trailingPE ? financials.trailingPE.toFixed(2) : 'TBD',
+            forwardPE: financials.forwardPE ? financials.forwardPE.toFixed(2) : 'TBD',
+            priceToSalesTTM: financials.priceToSalesTTM ? financials.priceToSalesTTM.toFixed(2) : 'TBD',
+            priceToBook: financials.priceToBook ? financials.priceToBook.toFixed(2) : 'TBD',
+        },
+        analystRatings: {
+            analystConsensus: financials.analystConsensus || 'TBD',
+            analystTargetPrice: financials.analystTargetPrice ? `$${financials.analystTargetPrice.toFixed(2)}` : 'TBD',
+        }
+    };
+
+    return {
+        ...scorecardData,
+        categories: Object.entries(scorecardData).map(([name, values]) => {
+            if(typeof values !== 'object' || name === 'overallScore' || name === 'quickBlurb') return null;
+
+            const typedName = name as keyof Company['scorecardData']['categories'][0];
+            
+            return {
+                name: typedName,
+                metrics: Object.entries(values as Record<string, string>).map(([metric, value]) => ({
+                    metric,
+                    value,
+                    score: 'Average'
+                }))
+            }
+        }).filter(Boolean) as any
+    }
+};
+
 
 // This is a helper function to map the JSON data to the Company type
-const mapJsonToCompany = (data: any, index: number): Company => {
+const mapJsonToCompany = async (data: any, index: number): Promise<Company> => {
     const { ticker } = data;
     const scorecardInfo = sampleScorecardData[ticker as keyof typeof sampleScorecardData] || { overallScore: 0, quickBlurb: ''};
+    
+    const processedScorecard = await processScorecardData(data);
+
     return {
         id: ticker.toLowerCase(),
         ticker: ticker,
@@ -185,27 +241,10 @@ const mapJsonToCompany = (data: any, index: number): Company => {
             holding: holdingStatus[index] || "No",
             ...data.extendedMetrics
         },
-        // It's better to process the scorecard data here
         scorecardData: {
-            ...data.scorecardData,
+            ...processedScorecard,
             overallScore: scorecardInfo.overallScore,
             quickBlurb: scorecardInfo.quickBlurb,
-            categories: Object.entries(data.scorecardData).map(([name, values]) => {
-                // This is a bit of a hack to get the categories right
-                if(typeof values !== 'object' || name === 'overallScore' || name === 'quickBlurb') return null;
-
-                const typedName = name as keyof Company['scorecardData']['categories'][0];
-                
-                return {
-                    name: typedName,
-                    metrics: Object.entries(values as Record<string, string>).map(([metric, value]) => ({
-                        metric,
-                        value,
-                        // This is a placeholder, you'll need to implement scoring logic
-                        score: 'Average'
-                    }))
-                }
-            }).filter(Boolean) as any
         },
         businessLines: (data.qualitativeData as any) ? [
              {
@@ -223,10 +262,23 @@ const mapJsonToCompany = (data: any, index: number): Company => {
     };
 };
 
-export const companies: Company[] = allCompanyData.map(mapJsonToCompany);
+let companiesPromise: Promise<Company[]> | null = null;
+
+const loadCompanies = async () => {
+    const mappedCompanies = await Promise.all(allCompanyData.map(mapJsonToCompany));
+    return mappedCompanies;
+};
+
+export const getCompanies = () => {
+    if (!companiesPromise) {
+        companiesPromise = loadCompanies();
+    }
+    return companiesPromise;
+}
 
 
-export const getCompanyById = (id: string) => {
+export const getCompanyById = async (id: string) => {
+    const companies = await getCompanies();
     return companies.find(c => c.id === id);
 }
 
