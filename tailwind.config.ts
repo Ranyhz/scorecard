@@ -1,4 +1,4 @@
-import type {Config} from 'tailwindcss';
+import type { Config } from 'tailwindcss';
 
 export default {
   darkMode: ['class'],
@@ -55,21 +55,21 @@ export default {
           '4': 'hsl(var(--chart-4))',
           '5': 'hsl(var(--chart-5))',
         },
-        sidebar: {
-          DEFAULT: 'hsl(var(--sidebar-background))',
-          foreground: 'hsl(var(--sidebar-foreground))',
-          primary: 'hsl(var(--sidebar-primary))',
-          'primary-foreground': 'hsl(var(--sidebar-primary-foreground))',
-          accent: 'hsl(var(--sidebar-accent))',
-          'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
-          border: 'hsl(var(--sidebar-border))',
-          ring: 'hsl(var(--sidebar-ring))',
-        },
+      },
+      boxShadow: {
+        'neu': '6px 6px 12px hsl(var(--border)), -6px -6px 12px hsl(0 0% 100% / 0.8)',
+        'neu-inset': 'inset 6px 6px 12px hsl(var(--border)), inset -6px -6px 12px hsl(0 0% 100% / 0.8)',
+        'neu-pressed': 'inset 3px 3px 7px hsl(var(--border)), inset -3px -3px 7px hsl(0 0% 100% / 0.8)',
+        'neu-dark': '6px 6px 12px #1e2126, -6px -6px 12px #2e333a',
+        'neu-dark-inset': 'inset 6px 6px 12px #1e2126, inset -6px -6px 12px #2e333a',
+        'neu-dark-pressed': 'inset 3px 3px 7px #1e2126, inset -3px -3px 7px #2e333a',
       },
       borderRadius: {
         lg: 'var(--radius)',
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)',
+        xl: 'calc(var(--radius) + 4px)',
+        '2xl': 'calc(var(--radius) + 8px)',
       },
       keyframes: {
         'accordion-down': {

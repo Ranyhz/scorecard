@@ -1,0 +1,47 @@
+import Link from 'next/link';
+import Image from 'next/image';
+import type { Company } from '@/lib/types';
+import { getFirstPrincipleMetric } from '@/data/company-data';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { cn } from '@/lib/utils';
+
+interface CompanyCardProps {
+  company: Company;
+}
+
+export default function CompanyCard({ company }: CompanyCardProps) {
+  const firstPrincipleMetric = getFirstPrincipleMetric(company);
+  const logo = PlaceHolderImages.find(img => img.id === company.logoId);
+
+  return (
+    <Link href={`/collection/${company.id}`} className="group block">
+      <div className={cn(
+        "h-full rounded-2xl p-4 flex flex-col justify-between transition-all duration-200",
+        "shadow-neu dark:shadow-neu-dark",
+        "group-hover:shadow-neu-pressed group-hover:dark:shadow-neu-dark-pressed"
+      )}>
+        <div>
+          <div className="flex items-center gap-4">
+            {logo && (
+              <div className="w-12 h-12 rounded-full flex items-center justify-center bg-background shadow-neu-inset dark:shadow-neu-dark-inset p-1">
+                 <Image
+                    src={logo.imageUrl}
+                    alt={`${company.companyName} logo`}
+                    width={40}
+                    height={40}
+                    className="rounded-full"
+                    data-ai-hint={logo.imageHint}
+                  />
+              </div>
+            )}
+            <h2 className="text-lg font-semibold text-foreground truncate">{company.companyName}</h2>
+          </div>
+          <p className="mt-4 text-2xl font-bold text-primary truncate" title={firstPrincipleMetric}>
+            {firstPrincipleMetric}
+          </p>
+        </div>
+        <p className="mt-4 text-sm font-medium text-muted-foreground self-end">{company.ticker}</p>
+      </div>
+    </Link>
+  );
+}
