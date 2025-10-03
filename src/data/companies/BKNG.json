@@ -1,0 +1,55 @@
+{
+  "ticker": "BKNG",
+  "companyName": "Booking Holdings",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "Gross Bookings Value (GBV)",
+    "growthDriver": "Optimizing merchant and agency models to secure higher direct profit margins.",
+    "competitiveAdvantage": "Unrivaled depth of global accommodation supply, especially strong outside of the US.",
+    "relativePosition": "The world's largest Online Travel Agency (OTA) by Gross Bookings Value (GBV).",
+    "quantifiedPosition": "$150B GBV (2024)."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "86.80%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "25%"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "10%",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "20x",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "5.3",
+    "nextYearRevenueGrowthPct": "11.7",
+    "subscriptionRevenuePct": "~0%",
+    "marketingAndSalesPct": "~30-35%",
+    "capexPct": "<2%",
+    "singlePointOfFailure": "Over-reliance on Google search.",
+    "insiderOwnershipPct": "0.20%",
+    "grossMarginPctTTM": "86.80%",
+    "latestNews": "Extended a strategic partnership to enhance flight offerings."
+  }
+}

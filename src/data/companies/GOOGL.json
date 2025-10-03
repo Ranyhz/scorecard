@@ -1,0 +1,55 @@
+{
+  "ticker": "GOOGL",
+  "companyName": "Alphabet Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "Search Advertising Revenue",
+    "growthDriver": "Integrating Generative AI to improve search results and monetize new ad formats.",
+    "competitiveAdvantage": "Vast, proprietary intent data derived from decades of user search history.",
+    "relativePosition": "Undisputed #1 global market leader in online search and search advertising.",
+    "quantifiedPosition": "Maintains 90%+ global search market share, generating $175B+ in annual ad revenue (2024)."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "58.90%",
+      "operatingMargin": "28%",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "0.08"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "26%",
+      "quarterlyEarningsGrowthYOY": "11%"
+    },
+    "valuation": {
+      "trailingPE": "27x",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "3.20%",
+    "nextYearRevenueGrowthPct": "10-15",
+    "subscriptionRevenuePct": "<10%",
+    "marketingAndSalesPct": "~12-15%",
+    "capexPct": "~10%",
+    "singlePointOfFailure": "A major shift in search behavior away from traditional web search to AI chatbots.",
+    "insiderOwnershipPct": "~6%",
+    "grossMarginPctTTM": "58.90%",
+    "latestNews": "Search & Other Ads are being integrated with AI. Google Cloud is a key focus for growth. YouTube is seeing strong growth in both advertising and subscriptions. Waymo is expanding its autonomous ride services."
+  }
+}

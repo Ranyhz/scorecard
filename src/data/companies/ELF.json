@@ -1,0 +1,55 @@
+{
+  "ticker": "ELF",
+  "companyName": "e.l.f. Beauty, Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "Total Revenue",
+    "growthDriver": "Maintaining high product inventory turnover and speed-to-market (velocity).",
+    "competitiveAdvantage": "Effective market disruptor by providing superior value at an accessible price point.",
+    "relativePosition": "Achieved the #3 ranking in the highly competitive U.S. mass market beauty category.",
+    "quantifiedPosition": "Holds approximately 10% market share in the U.S. mass beauty segment (2024)."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "69.40%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "76%",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "9.0x",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "2.70%",
+    "nextYearRevenueGrowthPct": "15-20",
+    "subscriptionRevenuePct": "~0%",
+    "marketingAndSalesPct": "~25-30%",
+    "capexPct": "<1%",
+    "singlePointOfFailure": "A shift in consumer trends away from its low-cost, digital-first strategy.",
+    "insiderOwnershipPct": "N/A",
+    "grossMarginPctTTM": "69.40%",
+    "latestNews": "TBD"
+  }
+}

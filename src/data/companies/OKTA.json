@@ -1,0 +1,55 @@
+{
+  "ticker": "OKTA",
+  "companyName": "Okta, Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "Dollar-Based Net Retention Rate (DBNRR)",
+    "growthDriver": "Initial client acquisition (land) followed by upselling new identity products (expand).",
+    "competitiveAdvantage": "The widest ecosystem of pre-built integrations, making it highly flexible and sticky for enterprises.",
+    "relativePosition": "The leading pure-play, vendor-neutral provider of cloud-based identity solutions.",
+    "quantifiedPosition": "Serves over 15,000 enterprise customers, with a 115% Dollar-Based Net Retention Rate (2024)."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "76.90%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "111%",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "6x",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "3.6",
+    "nextYearRevenueGrowthPct": "14",
+    "subscriptionRevenuePct": ">95%",
+    "marketingAndSalesPct": "~40-45%",
+    "capexPct": "<2%",
+    "singlePointOfFailure": "Another high-profile security breach.",
+    "insiderOwnershipPct": "4.80%",
+    "grossMarginPctTTM": "76.90%",
+    "latestNews": "TBD"
+  }
+}

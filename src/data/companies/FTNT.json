@@ -1,0 +1,55 @@
+{
+  "ticker": "FTNT",
+  "companyName": "Fortinet, Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "TBD",
+    "growthDriver": "TBD",
+    "competitiveAdvantage": "TBD",
+    "relativePosition": "TBD",
+    "quantifiedPosition": "TBD"
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "81.30%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "14.5",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "5",
+    "nextYearRevenueGrowthPct": "14.5",
+    "subscriptionRevenuePct": "~75%",
+    "marketingAndSalesPct": "~30%",
+    "capexPct": "<3%",
+    "singlePointOfFailure": "A major security breach.",
+    "insiderOwnershipPct": "17%",
+    "grossMarginPctTTM": "81.30%",
+    "latestNews": "The company has been expanding its portfolio through acquisitions of companies focused on cloud security (SASE) and data loss prevention (DLP)."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "ticker": "CELH",
+  "companyName": "Celsius Holdings, Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "Total Revenue & Case Volume",
+    "growthDriver": "Securing prime placement on store shelves and expanding distribution in convenience stores (C-Stores).",
+    "competitiveAdvantage": "A differentiated market position focused on novel flavor profiles and a strict zero-sugar formulation.",
+    "relativePosition": "Recognized as the fastest-growing brand in the highly competitive energy drink category.",
+    "quantifiedPosition": "Holds an estimated 15% market share of the total US energy drink market (2024 est.)."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "45.40%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "87%",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "10x",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "5.8",
+    "nextYearRevenueGrowthPct": "20-25",
+    "subscriptionRevenuePct": "~0%",
+    "marketingAndSalesPct": "N/A",
+    "capexPct": "~2%",
+    "singlePointOfFailure": "Intense competition from rivals like Pepsi and Coca-Cola.",
+    "insiderOwnershipPct": "~50%",
+    "grossMarginPctTTM": "45.40%",
+    "latestNews": "Launched new fizz-free options and is planning to release its first limited-time offer."
+  }
+}

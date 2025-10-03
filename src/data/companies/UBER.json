@@ -1,0 +1,55 @@
+{
+  "ticker": "UBER",
+  "companyName": "Uber Technologies",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "Gross Bookings Value (GMV), total number of trips, and the commission percentage (Take Rate).",
+    "growthDriver": "Amplifying scale advantages and leveraging strong supply/demand network effects.",
+    "competitiveAdvantage": "Unmatched operational density in major urban areas combined with strong consumer brand recognition.",
+    "relativePosition": "The undisputed #1 market leader in global ride-share services.",
+    "quantifiedPosition": "Processes over 2.6 billion total trips per quarter globally (2024)."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "33.90%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "20%",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "3.5x",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "3.9",
+    "nextYearRevenueGrowthPct": "17",
+    "subscriptionRevenuePct": "<5%",
+    "marketingAndSalesPct": "~10%",
+    "capexPct": "~5%",
+    "singlePointOfFailure": "A significant regulatory change reclassifying drivers.",
+    "insiderOwnershipPct": "N/A",
+    "grossMarginPctTTM": "33.90%",
+    "latestNews": "TBD"
+  }
+}

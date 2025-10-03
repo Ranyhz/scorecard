@@ -1,0 +1,55 @@
+{
+  "ticker": "GTLB",
+  "companyName": "GitLab Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "TBD",
+    "growthDriver": "TBD",
+    "competitiveAdvantage": "TBD",
+    "relativePosition": "TBD",
+    "quantifiedPosition": "TBD"
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "88.50%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "25",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "0.4",
+    "nextYearRevenueGrowthPct": "25",
+    "subscriptionRevenuePct": "~90%",
+    "marketingAndSalesPct": "~50%",
+    "capexPct": "<1%",
+    "singlePointOfFailure": "A strong, open-source competitor.",
+    "insiderOwnershipPct": "N/A",
+    "grossMarginPctTTM": "88.50%",
+    "latestNews": "Released GitLab 18 with new AI-native capabilities."
+  }
+}

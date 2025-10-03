@@ -1,0 +1,55 @@
+{
+  "ticker": "NU",
+  "companyName": "Nu Holdings",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "TBD",
+    "growthDriver": "TBD",
+    "competitiveAdvantage": "TBD",
+    "relativePosition": "TBD",
+    "quantifiedPosition": "TBD"
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "38.60%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "29-31",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "5",
+    "nextYearRevenueGrowthPct": "29-31",
+    "subscriptionRevenuePct": "100%",
+    "marketingAndSalesPct": "~10%",
+    "capexPct": "<2%",
+    "singlePointOfFailure": "Economic downturn in Latin America.",
+    "insiderOwnershipPct": "2.73%",
+    "grossMarginPctTTM": "38.60%",
+    "latestNews": "TBD"
+  }
+}

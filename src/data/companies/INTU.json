@@ -1,0 +1,55 @@
+{
+  "ticker": "INTU",
+  "companyName": "Intuit Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "TBD",
+    "growthDriver": "TBD",
+    "competitiveAdvantage": "TBD",
+    "relativePosition": "TBD",
+    "quantifiedPosition": "TBD"
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "56.70%",
+      "operatingMargin": "27%",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "18%",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "60x",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "2.8",
+    "nextYearRevenueGrowthPct": "6.9",
+    "subscriptionRevenuePct": ">80%",
+    "marketingAndSalesPct": "~15%",
+    "capexPct": "~5-10%",
+    "singlePointOfFailure": "Another major data breach.",
+    "insiderOwnershipPct": "N/A",
+    "grossMarginPctTTM": "56.70%",
+    "latestNews": "Launched an identity-proofing solution within its Kount 360 platform."
+  }
+}

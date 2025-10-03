@@ -1,0 +1,55 @@
+{
+  "ticker": "ADBE",
+  "companyName": "Adobe Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "Annual Recurring Revenue (ARR)",
+    "growthDriver": "Driving user upgrades to higher tiers and integrating Generative AI features (Firefly).",
+    "competitiveAdvantage": "Unquestionable position as the industry standard, enforced by proprietary file formats and deep professional training.",
+    "relativePosition": "The dominant #1 software provider for professional creative workflows (e.g., Photoshop, Illustrator).",
+    "quantifiedPosition": "Generates over $12B in Annual Recurring Revenue (ARR) from Digital Media subscriptions (2024)."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "89.10%",
+      "operatingMargin": "36%",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "11%",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "45x",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "2.7",
+    "nextYearRevenueGrowthPct": "11",
+    "subscriptionRevenuePct": ">90%",
+    "marketingAndSalesPct": "~25-30%",
+    "capexPct": "<5%",
+    "singlePointOfFailure": "Failure to integrate AI into its creative suite.",
+    "insiderOwnershipPct": "0.20%",
+    "grossMarginPctTTM": "89.10%",
+    "latestNews": "Launched the AI-powered \"Acrobat AI Assistant\" to synthesize and analyze documents."
+  }
+}

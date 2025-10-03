@@ -1,0 +1,55 @@
+{
+  "ticker": "MDB",
+  "companyName": "MongoDB, Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "TBD",
+    "growthDriver": "TBD",
+    "competitiveAdvantage": "TBD",
+    "relativePosition": "TBD",
+    "quantifiedPosition": "TBD"
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "72.30%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "17",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "2.2",
+    "nextYearRevenueGrowthPct": "17",
+    "subscriptionRevenuePct": "~96%",
+    "marketingAndSalesPct": "~50%",
+    "capexPct": "~2-3%",
+    "singlePointOfFailure": "Loss of developers to competing database technologies.",
+    "insiderOwnershipPct": "2.75%",
+    "grossMarginPctTTM": "72.30%",
+    "latestNews": "TBD"
+  }
+}

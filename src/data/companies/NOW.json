@@ -1,0 +1,55 @@
+{
+  "ticker": "NOW",
+  "companyName": "ServiceNow, Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "Rev, cRPO",
+    "growthDriver": "Recurring enterprise demand",
+    "competitiveAdvantage": "Integrated platform + AI capabilities",
+    "relativePosition": "Leader in enterprise workﬂow SaaS",
+    "quantifiedPosition": "$3,005M subscription rev in Q1 2025 (19% YoY)"
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "78.50%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "18-20",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "2",
+    "nextYearRevenueGrowthPct": "18-20",
+    "subscriptionRevenuePct": "~98%",
+    "marketingAndSalesPct": "~25-30%",
+    "capexPct": "<5%",
+    "singlePointOfFailure": "Loss of trust in platform's security and uptime.",
+    "insiderOwnershipPct": "N/A",
+    "grossMarginPctTTM": "78.50%",
+    "latestNews": "TBD"
+  }
+}

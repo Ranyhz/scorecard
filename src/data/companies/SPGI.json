@@ -1,0 +1,55 @@
+{
+  "ticker": "SPGI",
+  "companyName": "S&P Global Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "Total revenue and operating profit margins for the Ratings division.",
+    "growthDriver": "Capitalizing on high volumes of global debt and bond issuance by governments and corporations.",
+    "competitiveAdvantage": "Part of a long-standing oligopoly structure with a highly trusted and globally recognized reputation.",
+    "relativePosition": "The #1 recognized Global Credit Ratings agency in the world.",
+    "quantifiedPosition": "Estimated to hold approximately 45% of the global credit ratings market share."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "69.50%",
+      "operatingMargin": "45%",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "8%",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "35x",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "3.6",
+    "nextYearRevenueGrowthPct": "5-7",
+    "subscriptionRevenuePct": ">90%",
+    "marketingAndSalesPct": "~15-20%",
+    "capexPct": "<3%",
+    "singlePointOfFailure": "Reputational damage or regulatory scrutiny.",
+    "insiderOwnershipPct": "N/A",
+    "grossMarginPctTTM": "69.50%",
+    "latestNews": "TBD"
+  }
+}

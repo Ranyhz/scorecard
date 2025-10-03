@@ -1,0 +1,55 @@
+{
+  "ticker": "HIMS",
+  "companyName": "Hims & Hers Health, Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "# of Subscribers",
+    "growthDriver": "Leveraging scale and brand awareness to fuel customer acquisition flywheel.",
+    "competitiveAdvantage": "High brand trust combined with integrated, owned-and-operated pharmacy fulfillment.",
+    "relativePosition": "Dominant market leader in the U.S. Direct-to-Consumer telehealth space.",
+    "quantifiedPosition": "Reached 1.7M+ total subscribers as of Q2 2025."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "76.20%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "2%"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "45%",
+      "quarterlyEarningsGrowthYOY": "40%"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "5.5x",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "5.80%",
+    "nextYearRevenueGrowthPct": "25-30",
+    "subscriptionRevenuePct": "~95%",
+    "marketingAndSalesPct": "~65-70%",
+    "capexPct": "<1%",
+    "singlePointOfFailure": "Regulatory changes in telehealth or prescription advertising.",
+    "insiderOwnershipPct": "13.00%",
+    "grossMarginPctTTM": "76.20%",
+    "latestNews": "Launched a new men's health category with oral testosterone and personalized treatments."
+  }
+}

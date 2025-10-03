@@ -1,0 +1,55 @@
+{
+  "ticker": "META",
+  "companyName": "Meta Platforms, Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "DAU & Ad Impressions",
+    "growthDriver": "Improving ad targeting efficacy through advanced AI and ML models.",
+    "competitiveAdvantage": "Unmatched user scale and powerful network effects across Facebook, Instagram, and WhatsApp.",
+    "relativePosition": "Global leader in digital advertising, ranking second only to Google Search.",
+    "quantifiedPosition": "Over 3.2 billion Daily Active Users (DAUs) and $130B+ in annual ad revenue (2024)."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "80.90%",
+      "operatingMargin": "34%",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "15%",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "25x",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "4.40%",
+    "nextYearRevenueGrowthPct": "10-15",
+    "subscriptionRevenuePct": "<1%",
+    "marketingAndSalesPct": "~20-25%",
+    "capexPct": "~25-30%",
+    "singlePointOfFailure": "Regulatory pressure over data privacy and anti-trust laws.",
+    "insiderOwnershipPct": "~13%",
+    "grossMarginPctTTM": "80.90%",
+    "latestNews": "Focusing on the Metaverse (Reality Labs) with new headsets. Family of Apps (Facebook, Instagram, WhatsApp) is seeing monetization efforts in Reels and business messaging."
+  }
+}

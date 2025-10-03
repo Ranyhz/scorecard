@@ -17,7 +17,7 @@ export type ScorecardMetric = {
 };
 
 export type ScorecardCategory = {
-  name: "Profitability" | "Management" | "Growth" | "Valuation" | "Financial Health";
+  name: "profitability" | "managementEffectiveness" | "financialHealth" | "growth" | "valuation" | "analystRatings";
   metrics: ScorecardMetric[];
 };
 

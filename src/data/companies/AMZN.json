@@ -1,0 +1,55 @@
+{
+  "ticker": "AMZN",
+  "companyName": "Amazon.com, Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "AWS Revenue Growth & OP Margin",
+    "growthDriver": "Securing high-margin contracts for large-scale Generative AI workloads.",
+    "competitiveAdvantage": "Leveraging proprietary, cost-optimized silicon (Trainium/Inferentia) for AI training and inference.",
+    "relativePosition": "Maintains the dominant, #1 global position in the Public Cloud infrastructure market.",
+    "quantifiedPosition": "32% overall market share, generating an annualized revenue run-rate of $105B (2024)."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "48.80%",
+      "operatingMargin": "30%",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "18%",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "17%",
+      "quarterlyEarningsGrowthYOY": "25%"
+    },
+    "valuation": {
+      "trailingPE": "52x",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "2.10%",
+    "nextYearRevenueGrowthPct": "10-15",
+    "subscriptionRevenuePct": "~7%",
+    "marketingAndSalesPct": "~15%",
+    "capexPct": "~13-15%",
+    "singlePointOfFailure": "A loss of its technological lead in cloud computing (AWS).",
+    "insiderOwnershipPct": "~10.1%",
+    "grossMarginPctTTM": "48.80%",
+    "latestNews": "The company continues to invest in its E-commerce and Retail business, including recent partnerships with grocery chains. Amazon Web Services (AWS) is a major focus for investment."
+  }
+}

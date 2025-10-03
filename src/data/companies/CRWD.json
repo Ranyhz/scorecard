@@ -1,0 +1,55 @@
+{
+  "ticker": "CRWD",
+  "companyName": "CrowdStrike Holdings",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "TBD",
+    "growthDriver": "TBD",
+    "competitiveAdvantage": "TBD",
+    "relativePosition": "TBD",
+    "quantifiedPosition": "TBD"
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "74.50%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "33",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "1",
+    "nextYearRevenueGrowthPct": "33",
+    "subscriptionRevenuePct": "~95%",
+    "marketingAndSalesPct": "~45-50%",
+    "capexPct": "<2%",
+    "singlePointOfFailure": "A major breach of one of their clients.",
+    "insiderOwnershipPct": "1.80%",
+    "grossMarginPctTTM": "74.50%",
+    "latestNews": "Earned FedRAMP High Authorization."
+  }
+}

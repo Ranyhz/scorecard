@@ -1,0 +1,55 @@
+{
+  "ticker": "ASML",
+  "companyName": "ASML Holding N.V.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "TBD",
+    "growthDriver": "TBD",
+    "competitiveAdvantage": "TBD",
+    "relativePosition": "TBD",
+    "quantifiedPosition": "TBD"
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "52.50%",
+      "operatingMargin": "TBD",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "15",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "3.4",
+    "nextYearRevenueGrowthPct": "15",
+    "subscriptionRevenuePct": "<10%",
+    "marketingAndSalesPct": "<5%",
+    "capexPct": ">10%",
+    "singlePointOfFailure": "A loss of its technological lead in EUV lithography.",
+    "insiderOwnershipPct": "0.02%",
+    "grossMarginPctTTM": "52.50%",
+    "latestNews": "Entered a strategic partnership with Mistral AI."
+  }
+}

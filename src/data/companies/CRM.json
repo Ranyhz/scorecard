@@ -1,0 +1,55 @@
+{
+  "ticker": "CRM",
+  "companyName": "Salesforce Inc.",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "Annual Recurring Revenue (ARR)",
+    "growthDriver": "Integrating advanced AI to automate sales workflows and improve sales team efficiency.",
+    "competitiveAdvantage": "Decades-long legacy as the original and entrenched category leader in Customer Relationship Management (CRM).",
+    "relativePosition": "Maintains the dominant #1 market share position in the global CRM software market.",
+    "quantifiedPosition": "Holds approximately 23% of the total CRM market share, generating $34B in annual revenue (2024)."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "76.20%",
+      "operatingMargin": "31%",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "11%",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "TBD",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "4.10%",
+    "nextYearRevenueGrowthPct": "8-10",
+    "subscriptionRevenuePct": ">90%",
+    "marketingAndSalesPct": "~40-45%",
+    "capexPct": "<2%",
+    "singlePointOfFailure": "A shift in enterprise spending to open-source or lower-cost CRM solutions.",
+    "insiderOwnershipPct": "0.80%",
+    "grossMarginPctTTM": "76.20%",
+    "latestNews": "TBD"
+  }
+}

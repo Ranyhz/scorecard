@@ -1,0 +1,55 @@
+{
+  "ticker": "ZETA",
+  "companyName": "Zeta Global",
+  "realTimeData": {
+    "dailyChangePercentage": "+0.00%",
+    "currentPrice": "$0.00"
+  },
+  "qualitativeData": {
+    "firstPrincipleMetric": "Total number of large, high-value clients using the full platform.",
+    "growthDriver": "Securing initial land deals and successfully expanding services and spend within existing clients.",
+    "competitiveAdvantage": "Uniquely proprietary data assets and AI models for consumer identification and marketing personalization.",
+    "relativePosition": "Occupies a specialized niche compared to giant, broad Customer Relationship Management (CRM) competitors.",
+    "quantifiedPosition": "Serves approximately 500 scaled, high-value enterprise clients (2024)."
+  },
+  "scorecardData": {
+    "profitability": {
+      "grossMargin": "60.90%",
+      "operatingMargin": "18%",
+      "netProfitMargin": "TBD"
+    },
+    "managementEffectiveness": {
+      "returnOnEquity": "TBD",
+      "returnOnAssets": "TBD"
+    },
+    "financialHealth": {
+      "currentRatio": "TBD",
+      "debtToEquity": "TBD"
+    },
+    "growth": {
+      "quarterlyRevenueGrowthYOY": "24%",
+      "quarterlyEarningsGrowthYOY": "TBD"
+    },
+    "valuation": {
+      "trailingPE": "TBD",
+      "forwardPE": "TBD",
+      "priceToSalesTTM": "4.5x",
+      "priceToBook": "TBD"
+    },
+    "analystRatings": {
+      "analystConsensus": "TBD",
+      "analystTargetPrice": "TBD"
+    }
+  },
+  "extendedMetrics": {
+    "fcfYieldPct": "4.4",
+    "nextYearRevenueGrowthPct": "20",
+    "subscriptionRevenuePct": "N/A",
+    "marketingAndSalesPct": "N/A",
+    "capexPct": "<2%",
+    "singlePointOfFailure": "The deprecation of third-party cookies.",
+    "insiderOwnershipPct": "N/A",
+    "grossMarginPctTTM": "60.90%",
+    "latestNews": "TBD"
+  }
+}

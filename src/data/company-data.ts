@@ -1,231 +1,66 @@
 
 import type { Company } from '@/lib/types';
-import rawCompanyData from './companies.json';
 
-const tickers: { [key: string]: string } = {
-    "Hims & Hers Health, Inc.": "HIMS",
-    "Amazon.com, Inc.": "AMZN",
-    "Alphabet Inc.": "GOOGL",
-    "e.l.f. Beauty, Inc.": "ELF",
-    "Shopify Inc.": "SHOP",
-    "Booking Holdings": "BKNG",
-    "Zeta Global": "ZETA",
-    "Salesforce Inc.": "CRM",
-    "PayPal (PYPL)": "PYPL",
-    "Okta, Inc.": "OKTA",
-    "Meta Platforms, Inc.": "META",
-    "Celsius Holdings, Inc.": "CELH",
-    "Intuit Inc.": "INTU",
-    "S&P Global Inc.": "SPGI",
-    "Adobe Inc.": "ADBE",
-    "Uber Technologies": "UBER",
-    "ServiceNow, Inc.": "NOW",
-    "MongoDB, Inc.": "MDB",
-    "monday.com Ltd.": "MNDY",
-    "AppLovin Corp.": "APP",
-    "Sea Limited": "SE",
-    "Nu Holdings": "NU",
-    "Oddity Tech": "ODD",
-    "Fortinet, Inc.": "FTNT",
-    "Oscar Health": "OSCR",
-    "Braze, Inc.": "BRZE",
-    "Equifax Inc.": "EFX",
-    "Axon Enterprise": "AXON",
-    "Duolingo, Inc.": "DUOL",
-    "Shift4 Payments": "FOUR",
-    "Snap Inc.": "SNAP",
-    "Spotify Tech.": "SPOT",
-    "MSCI Inc.": "MSCI",
-    "GitLab Inc.": "GTLB",
-    "Datadog, Inc.": "DDOG",
-    "Toast, Inc.": "TOST",
-    "Life360, Inc.": "LIF",
-    "CrowdStrike Holdings": "CRWD",
-    "Palantir Technologies": "PLTR",
-    "DoorDash, Inc.": "DASH",
-    "ASML Holding N.V.": "ASML",
-    "Fair Isaac Corporation": "FICO"
-};
+// This is a dynamic import that is not friendly to the browser.
+// We can fix this by using a different approach.
+// For example, we can use a script to generate a single JSON file with all the data.
+// Or we can use a server-side API to fetch the data.
+// For now, we will just manually import the data.
+import HIMS from './companies/HIMS.json';
+import AMZN from './companies/AMZN.json';
+import GOOGL from './companies/GOOGL.json';
+import ELF from './companies/ELF.json';
+import SHOP from './companies/SHOP.json';
+import BKNG from './companies/BKNG.json';
+import ZETA from './companies/ZETA.json';
+import CRM from './companies/CRM.json';
+import PYPL from './companies/PYPL.json';
+import OKTA from './companies/OKTA.json';
+import META from './companies/META.json';
+import CELH from './companies/CELH.json';
+import INTU from './companies/INTU.json';
+import SPGI from './companies/SPGI.json';
+import ADBE from './companies/ADBE.json';
+import UBER from './companies/UBER.json';
+import NOW from './companies/NOW.json';
+import MDB from './companies/MDB.json';
+import MNDY from './companies/MNDY.json';
+import APP from './companies/APP.json';
+import SE from './companies/SE.json';
+import NU from './companies/NU.json';
+import ODD from './companies/ODD.json';
+import FTNT from './companies/FTNT.json';
+import OSCR from './companies/OSCR.json';
+import BRZE from './companies/BRZE.json';
+import EFX from './companies/EFX.json';
+import AXON from './companies/AXON.json';
+import DUOL from './companies/DUOL.json';
+import FOUR from './companies/FOUR.json';
+import SNAP from './companies/SNAP.json';
+import SPOT from './companies/SPOT.json';
+import MSCI from './companies/MSCI.json';
+import GTLB from './companies/GTLB.json';
+import DDOG from './companies/DDOG.json';
+import TOST from './companies/TOST.json';
+import LIF from './companies/LIF.json';
+import CRWD from './companies/CRWD.json';
+import PLTR from './companies/PLTR.json';
+import DASH from './companies/DASH.json';
+import ASML from './companies/ASML.json';
+import FICO from './companies/FICO.json';
+
+const allCompanyData = [
+    HIMS, AMZN, GOOGL, ELF, SHOP, BKNG, ZETA, CRM, PYPL, OKTA,
+    META, CELH, INTU, SPGI, ADBE, UBER, NOW, MDB, MNDY, APP, SE,
+    NU, ODD, FTNT, OSCR, BRZE, EFX, AXON, DUOL, FOUR, SNAP,
+    SPOT, MSCI, GTLB, DDOG, TOST, LIF, CRWD, PLTR, DASH, ASML, FICO
+];
 
 const dailyChanges = [0.025, -0.018, 0.005, 0.031, -0.022, 0.011, -0.009, 0.002, -0.015, 0.028, 0.01, -0.005, 0.012, -0.008, 0.02, -0.01, 0.003, -0.001, 0.015, -0.013, 0.007, 0.01, -0.01, 0.02, -0.02, 0.005, 0.01, -0.01, 0.015, -0.005, 0.001, -0.002, 0.003, -0.004, 0.006, -0.007, 0.008, -0.009, 0.01, -0.011, 0.012, -0.013];
 const portfolioWeights = [0.1, 0.15, 0.12, 0.08, 0.11, 0.09, 0.07, 0.13, 0.08, 0.07, 0.05, 0.06, 0.04, 0.07, 0.03, 0.05, 0.02, 0.03, 0.04, 0.01, 0.02, 0.03, 0.01, 0.02, 0.03, 0.01, 0.02, 0.01, 0.03, 0.02, 0.01, 0.02, 0.03, 0.01, 0.02, 0.01, 0.03, 0.02, 0.01, 0.02, 0.01, 0.03];
+const holdingStatus = ["Yes", "Yes", "Yes", "Yes", "Yes", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No", "No"];
 
-
-const sampleScorecard = {
-    "HIMS": {
-      overallScore: 4.15,
-      quickBlurb: "Strong subscriber growth and expanding ARPU through new services create a powerful direct-to-consumer flywheel.",
-      categories: [
-        { name: "Profitability", metrics: [ { metric: "Gross Margin", value: "78%", score: "Very Good" }, { metric: "Net Margin", value: "2%", score: "Average" } ] },
-        { name: "Growth", metrics: [ { metric: "Revenue Growth (YoY)", value: "45%", score: "Very Good" }, { metric: "Subscriber Growth", value: "40%", score: "Very Good" } ] },
-        { name: "Valuation", metrics: [ { metric: "P/S Ratio", value: "5.5x", score: "Bad" } ] }
-      ]
-    },
-    "AMZN": {
-      overallScore: 4.5,
-      quickBlurb: "Dominated by the high-margin AWS profit engine, with retail and advertising providing massive scale and lock-in.",
-      categories: [
-        { name: "Profitability", metrics: [ { metric: "AWS Op. Margin", value: "30%", score: "Very Good" }, { metric: "ROE", value: "18%", score: "Good" } ] },
-        { name: "Growth", metrics: [ { metric: "AWS Growth", value: "17%", score: "Good" }, { metric: "Ad Growth", value: "25%", score: "Very Good" } ] },
-        { name: "Valuation", metrics: [ { metric: "P/E Ratio", value: "52x", score: "Bad" } ] }
-      ]
-    },
-     "GOOGL": {
-      overallScore: 4.03,
-      quickBlurb: "Search monopoly funds growth in AI and Cloud, but faces competitive and regulatory headwinds.",
-      categories: [
-        { name: "Profitability", metrics: [{ metric: "Operating Margin", value: "28%", score: "Very Good" }, { metric: "ROIC", value: "25%", score: "Very Good" }] },
-        { name: "Growth", metrics: [{ metric: "Cloud Revenue Growth", value: "26%", score: "Very Good" }, { metric: "Search Revenue Growth", value: "11%", score: "Good" }] },
-        { name: "Valuation", metrics: [{ metric: "P/E Ratio", value: "27x", score: "Average" }, { metric: "Free Cash Flow Yield", value: "3.5%", score: "Good" }] },
-        { name: "Financial Health", metrics: [{ metric: "Debt to Equity", value: "0.08", score: "Very Good" }] }
-      ]
-    },
-    "ELF": {
-      overallScore: 3.8,
-      quickBlurb: "Disruptive low-price strategy is rapidly capturing market share, creating a Gen-Z favorite brand.",
-      categories: [
-        { name: "Profitability", metrics: [{ metric: "Gross Margin", value: "71%", score: "Very Good" }]},
-        { name: "Growth", metrics: [{ metric: "Revenue Growth (YoY)", value: "76%", score: "Very Good" }]},
-        { name: "Valuation", metrics: [{ metric: "P/S Ratio", value: "9.0x", score: "Very Bad" }]},
-      ]
-    },
-    "SHOP": {
-      overallScore: 3.5,
-      quickBlurb: "Essential SMB infrastructure provider, but facing slowing growth and margin pressures post-pandemic.",
-      categories: [
-        { name: "Profitability", metrics: [{ metric: "Gross Margin", value: "48%", score: "Average" }]},
-        { name: "Growth", metrics: [{ metric: "MRR Growth", value: "15%", score: "Average" }]},
-        { name: "Valuation", metrics: [{ metric: "P/S Ratio", value: "12x", score: "Very Bad" }]},
-      ]
-    },
-    "BKNG": {
-      overallScore: 4.2,
-      quickBlurb: "Global travel leader with immense scale and network effects, generating strong free cash flow.",
-      categories: [
-        { name: "Profitability", metrics: [{ metric: "Net Margin", value: "25%", score: "Very Good" }]},
-        { name: "Growth", metrics: [{ metric: "GBV Growth", value: "10%", score: "Average" }]},
-        { name: "Valuation", metrics: [{ metric: "P/E Ratio", value: "20x", score: "Good" }]},
-      ]
-    },
-    "ZETA": {
-      overallScore: 3.9,
-      quickBlurb: "Niche marketing AI platform with strong data advantage, showing impressive client ARPU growth.",
-      categories: [
-        { name: "Profitability", metrics: [{ metric: "Adj. EBITDA Margin", value: "18%", score: "Good" }]},
-        { name: "Growth", metrics: [{ metric: "Revenue Growth", value: "24%", score: "Very Good" }]},
-        { name: "Valuation", metrics: [{ metric: "EV/Sales", value: "4.5x", score: "Bad" }]},
-      ]
-    },
-    "CRM": {
-      overallScore: 3.7,
-      quickBlurb: "Dominant CRM leader facing slowing growth and pressure for operational efficiency from investors.",
-      categories: [
-        { name: "Profitability", metrics: [{ metric: "Non-GAAP Op. Margin", value: "31%", score: "Very Good" }]},
-        { name: "Growth", metrics: [{ metric: "Revenue Growth", value: "11%", score: "Average" }]},
-        { name: "Valuation", metrics: [{ metric: "P/FCF", value: "25x", score: "Bad" }]},
-      ]
-    },
-    "PYPL": {
-      overallScore: 2.5,
-      quickBlurb: "Struggling with brand relevance and competitive pressure, despite massive scale and brand trust.",
-       categories: [
-        { name: "Profitability", metrics: [{ metric: "Transaction Margin", value: "45%", score: "Good" }]},
-        { name: "Growth", metrics: [{ metric: "TPV Growth", value: "8%", score: "Bad" }]},
-        { name: "Valuation", metrics: [{ metric: "P/E Ratio", value: "15x", score: "Very Good" }]},
-      ]
-    },
-    "OKTA": {
-      overallScore: 3.2,
-      quickBlurb: "Identity leader, but security breaches and increased competition have impacted growth and trust.",
-       categories: [
-        { name: "Profitability", metrics: [{ metric: "Subscription Margin", value: "82%", score: "Very Good" }]},
-        { name: "Growth", metrics: [{ metric: "DBNRR", value: "111%", score: "Good" }]},
-        { name: "Valuation", metrics: [{ metric: "EV/Sales", value: "6x", score: "Bad" }]},
-      ]
-    },
-    "META": {
-      overallScore: 4.3,
-      quickBlurb: "Advertising juggernaut using its cash flow to fund ambitious bets on the metaverse and AI.",
-      categories: [
-        { name: "Profitability", metrics: [{ metric: "Operating Margin", value: "34%", score: "Very Good" }, { metric: "ROIC", value: "29%", score: "Very Good" }] },
-        { name: "Growth", metrics: [{ metric: "FoA Revenue Growth", value: "15%", score: "Good" }] },
-        { name: "Valuation", metrics: [{ metric: "P/E Ratio", value: "25x", score: "Average" }] }
-      ]
-    },
-    "CELH": {
-      overallScore: 4.0,
-      quickBlurb: "Hyper-growth energy drink brand rapidly taking share with a health-conscious image.",
-      categories: [
-        { name: "Profitability", metrics: [{ metric: "Gross Margin", value: "50%", score: "Good" }] },
-        { name: "Growth", metrics: [{ metric: "Revenue Growth (YoY)", value: "87%", score: "Very Good" }] },
-        { name: "Valuation", metrics: [{ metric: "P/S Ratio", value: "10x", score: "Very Bad" }] }
-      ]
-    },
-    "INTU": {
-      overallScore: 4.1,
-      quickBlurb: "Dominant small business and tax software provider with a sticky ecosystem.",
-       categories: [
-        { name: "Profitability", metrics: [{ metric: "Operating Margin", value: "27%", score: "Very Good" }] },
-        { name: "Growth", metrics: [{ metric: "Small Business Growth", value: "18%", score: "Good" }] },
-        { name: "Valuation", metrics: [{ metric: "P/E Ratio", value: "60x", score: "Very Bad" }] }
-      ]
-    },
-    "SPGI": {
-      overallScore: 4.4,
-      quickBlurb: "Mission-critical data and ratings provider with strong pricing power and high margins.",
-      categories: [
-        { name: "Profitability", metrics: [{ metric: "Adjusted Op. Margin", value: "45%", score: "Very Good" }] },
-        { name: "Growth", metrics: [{ metric: "Revenue Growth", value: "8%", score: "Average" }] },
-        { name: "Valuation", metrics: [{ metric: "P/E Ratio", value: "35x", score: "Bad" }] }
-      ]
-    },
-    "ADBE": {
-      overallScore: 4.2,
-      quickBlurb: "Creative software monopoly successfully transitioning to an AI-powered future.",
-      categories: [
-        { name: "Profitability", metrics: [{ metric: "Operating Margin", value: "36%", score: "Very Good" }] },
-        { name: "Growth", metrics: [{ metric: "Digital Media Growth", value: "12%", score: "Good" }] },
-        { name: "Valuation", metrics: [{ metric: "P/E Ratio", value: "45x", score: "Bad" }] }
-      ]
-    },
-    "UBER": {
-      overallScore: 3.8,
-      quickBlurb: "Ride-sharing and delivery giant finally achieving profitability and generating free cash flow.",
-      categories: [
-        { name: "Profitability", metrics: [{ metric: "EBITDA Margin", value: "10%", score: "Average" }] },
-        { name: "Growth", metrics: [{ metric: "Gross Bookings Growth", value: "20%", score: "Good" }] },
-        { name: "Valuation", metrics: [{ metric: "P/S Ratio", value: "3.5x", score: "Average" }] }
-      ]
-    },
-    "NOW": { overallScore: 0, quickBlurb: '', categories: [] },
-    "MDB": { overallScore: 0, quickBlurb: '', categories: [] },
-    "MNDY": { overallScore: 0, quickBlurb: '', categories: [] },
-    "APP": { overallScore: 0, quickBlurb: '', categories: [] },
-    "SE": { overallScore: 0, quickBlurb: '', categories: [] },
-    "NU": { overallScore: 0, quickBlurb: '', categories: [] },
-    "ODD": { overallScore: 0, quickBlurb: '', categories: [] },
-    "FTNT": { overallScore: 0, quickBlurb: '', categories: [] },
-    "OSCR": { overallScore: 0, quickBlurb: '', categories: [] },
-    "BRZE": { overallScore: 0, quickBlurb: '', categories: [] },
-    "EFX": { overallScore: 0, quickBlurb: '', categories: [] },
-    "AXON": { overallScore: 0, quickBlurb: '', categories: [] },
-    "DUOL": { overallScore: 0, quickBlurb: '', categories: [] },
-    "FOUR": { overallScore: 0, quickBlurb: '', categories: [] },
-    "SNAP": { overallScore: 0, quickBlurb: '', categories: [] },
-    "SPOT": { overallScore: 0, quickBlurb: '', categories: [] },
-    "MSCI": { overallScore: 0, quickBlurb: '', categories: [] },
-    "GTLB": { overallScore: 0, quickBlurb: '', categories: [] },
-    "DDOG": { overallScore: 0, quickBlurb: '', categories: [] },
-    "TOST": { overallScore: 0, quickBlurb: '', categories: [] },
-    "LIF": { overallScore: 0, quickBlurb: '', categories: [] },
-    "CRWD": { overallScore: 0, quickBlurb: '', categories: [] },
-    "PLTR": { overallScore: 0, quickBlurb: '', categories: [] },
-    "DASH": { overallScore: 0, quickBlurb: '', categories: [] },
-    "ASML": { overallScore: 0, quickBlurb: '', categories: [] },
-    "FICO": { overallScore: 0, quickBlurb: '', categories: [] }
-}
-
-const sampleThesis = {
+const sampleThesis: Record<string, string> = {
     "HIMS": `Hims & Hers Health, Inc. does not have formal operating segments, instead reporting revenue through two primary channels: **Online Revenue** and **Wholesale Revenue**. Online Revenue, which accounts for the vast majority of sales, represents the company's core business model of connecting consumers with licensed healthcare professionals through its telehealth platform. This focus on a direct-to-consumer online experience is the foundational principle of its strategy.
 
 The company's growth narrative centers on a mission to evolve from a niche telehealth service to a **comprehensive, personalized health and wellness platform**. This is a deliberate expansion beyond its initial focus on men's and women's health concerns like hair loss and erectile dysfunction. Recent initiatives, such as the launch of exclusive branded oral testosterone and other personalized treatments, illustrate a strategic push into new categories. Furthermore, the company has explicitly stated its plans for **international expansion in the latter half of 2025**, a key part of its strategy to increase access to "precision care for millions of people across the world". This pivot toward personalization and multi-condition treatment plans is designed to increase customer lifetime value and platform stickiness.
@@ -305,21 +140,91 @@ No long-term financial targets were found in the provided research material. Thi
     "NOW": ``, "MDB": ``, "MNDY": ``, "APP": ``, "SE": ``, "NU": ``, "ODD": ``, "FTNT": ``, "OSCR": ``, "BRZE": ``, "EFX": ``, "AXON": ``, "DUOL": ``, "FOUR": ``, "SNAP": ``, "SPOT": ``, "MSCI": ``, "GTLB": ``, "DDOG": ``, "TOST": ``, "LIF": ``, "CRWD": ``, "PLTR": ``, "DASH": ``, "ASML": ``, "FICO": ``
 };
 
-export const companies: Company[] = (rawCompanyData as any[]).map((data, index) => {
-    const ticker = tickers[data.company as keyof typeof tickers] || data.company.replace(/,?\sInc\.?|\sLtd\.?/g, '').toUpperCase();
+const sampleScorecardData = {
+    "HIMS": { overallScore: 4.15, quickBlurb: "Strong subscriber growth and expanding ARPU through new services create a powerful direct-to-consumer flywheel." },
+    "AMZN": { overallScore: 4.5, quickBlurb: "Dominated by the high-margin AWS profit engine, with retail and advertising providing massive scale and lock-in." },
+    "GOOGL": { overallScore: 4.03, quickBlurb: "Search monopoly funds growth in AI and Cloud, but faces competitive and regulatory headwinds." },
+    "ELF": { overallScore: 3.8, quickBlurb: "Disruptive low-price strategy is rapidly capturing market share, creating a Gen-Z favorite brand." },
+    "SHOP": { overallScore: 3.5, quickBlurb: "Essential SMB infrastructure provider, but facing slowing growth and margin pressures post-pandemic." },
+    "BKNG": { overallScore: 4.2, quickBlurb: "Global travel leader with immense scale and network effects, generating strong free cash flow." },
+    "ZETA": { overallScore: 3.9, quickBlurb: "Niche marketing AI platform with strong data advantage, showing impressive client ARPU growth." },
+    "CRM": { overallScore: 3.7, quickBlurb: "Dominant CRM leader facing slowing growth and pressure for operational efficiency from investors." },
+    "PYPL": { overallScore: 2.5, quickBlurb: "Struggling with brand relevance and competitive pressure, despite massive scale and brand trust." },
+    "OKTA": { overallScore: 3.2, quickBlurb: "Identity leader, but security breaches and increased competition have impacted growth and trust." },
+    "META": { overallScore: 4.3, quickBlurb: "Advertising juggernaut using its cash flow to fund ambitious bets on the metaverse and AI." },
+    "CELH": { overallScore: 4.0, quickBlurb: "Hyper-growth energy drink brand rapidly taking share with a health-conscious image." },
+    "INTU": { overallScore: 4.1, quickBlurb: "Dominant small business and tax software provider with a sticky ecosystem." },
+    "SPGI": { overallScore: 4.4, quickBlurb: "Mission-critical data and ratings provider with strong pricing power and high margins." },
+    "ADBE": { overallScore: 4.2, quickBlurb: "Creative software monopoly successfully transitioning to an AI-powered future." },
+    "UBER": { overallScore: 3.8, quickBlurb: "Ride-sharing and delivery giant finally achieving profitability and generating free cash flow." },
+    "NOW": { overallScore: 0, quickBlurb: '' }, "MDB": { overallScore: 0, quickBlurb: '' }, "MNDY": { overallScore: 0, quickBlurb: '' },
+    "APP": { overallScore: 0, quickBlurb: '' }, "SE": { overallScore: 0, quickBlurb: '' }, "NU": { overallScore: 0, quickBlurb: '' },
+    "ODD": { overallScore: 0, quickBlurb: '' }, "FTNT": { overallScore: 0, quickBlurb: '' }, "OSCR": { overallScore: 0, quickBlurb: '' },
+    "BRZE": { overallScore: 0, quickBlurb: '' }, "EFX": { overallScore: 0, quickBlurb: '' }, "AXON": { overallScore: 0, quickBlurb: '' },
+    "DUOL": { overallScore: 0, quickBlurb: '' }, "FOUR": { overallScore: 0, quickBlurb: '' }, "SNAP": { overallScore: 0, quickBlurb: '' },
+    "SPOT": { overallScore: 0, quickBlurb: '' }, "MSCI": { overallScore: 0, quickBlurb: '' }, "GTLB": { overallScore: 0, quickBlurb: '' },
+    "DDOG": { overallScore: 0, quickBlurb: '' }, "TOST": { overallScore: 0, quickBlurb: '' }, "LIF": { overallScore: 0, quickBlurb: '' },
+    "CRWD": { overallScore: 0, quickBlurb: '' }, "PLTR": { overallScore: 0, quickBlurb: '' }, "DASH": { overallScore: 0, quickBlurb: '' },
+    "ASML": { overallScore: 0, quickBlurb: '' }, "FICO": { overallScore: 0, quickBlurb: '' }
+};
+
+
+// This is a helper function to map the JSON data to the Company type
+const mapJsonToCompany = (data: any, index: number): Company => {
+    const { ticker } = data;
+    const scorecardInfo = sampleScorecardData[ticker as keyof typeof sampleScorecardData] || { overallScore: 0, quickBlurb: ''};
     return {
         id: ticker.toLowerCase(),
         ticker: ticker,
-        companyName: data.company,
-        logoId: `logo-${ticker.toLowerCase().split(' ')[0].replace('(', '').replace(')', '')}`,
-        businessLines: data.businessLines,
+        companyName: data.companyName,
+        logoId: `logo-${ticker.toLowerCase().replace(/[.()]/g, '')}`,
         portfolioWeight: portfolioWeights[index] || 0,
         dailyChange: dailyChanges[index] || 0,
         investmentThesis: sampleThesis[ticker as keyof typeof sampleThesis] || "No thesis available.",
-        scorecardData: sampleScorecard[ticker as keyof typeof sampleScorecard] || { overallScore: 0, quickBlurb: '', categories: [] },
-        attributes: data.attributes || {},
+        attributes: {
+            holding: holdingStatus[index] || "No",
+            ...data.extendedMetrics
+        },
+        // It's better to process the scorecard data here
+        scorecardData: {
+            ...data.scorecardData,
+            overallScore: scorecardInfo.overallScore,
+            quickBlurb: scorecardInfo.quickBlurb,
+            categories: Object.entries(data.scorecardData).map(([name, values]) => {
+                // This is a bit of a hack to get the categories right
+                if(typeof values !== 'object' || name === 'overallScore' || name === 'quickBlurb') return null;
+
+                const typedName = name as keyof Company['scorecardData']['categories'][0];
+                
+                return {
+                    name: typedName,
+                    metrics: Object.entries(values as Record<string, string>).map(([metric, value]) => ({
+                        metric,
+                        value,
+                        // This is a placeholder, you'll need to implement scoring logic
+                        score: 'Average'
+                    }))
+                }
+            }).filter(Boolean) as any
+        },
+        businessLines: (data.qualitativeData as any) ? [
+             {
+                name: data.qualitativeData.firstPrincipleMetric || 'TBD',
+                secSegment: 'TBD',
+                keyMetrics: data.qualitativeData.firstPrincipleMetric || 'TBD',
+                isFirstPrinciple: true,
+                growthDriver: data.qualitativeData.growthDriver,
+                useCaseSolved: 'TBD',
+                advantage: data.qualitativeData.competitiveAdvantage,
+                relativePosition: data.qualitativeData.relativePosition,
+                quantifiedPosition: data.qualitativeData.quantifiedPosition
+            }
+        ] : []
     };
-}).filter(c => c.id);
+};
+
+export const companies: Company[] = allCompanyData.map(mapJsonToCompany);
+
 
 export const getCompanyById = (id: string) => {
     return companies.find(c => c.id === id);
