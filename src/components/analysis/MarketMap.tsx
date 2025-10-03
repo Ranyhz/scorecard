@@ -35,47 +35,19 @@ const squarify = (items: Item[], rect: { x: number; y: number; width: number; he
     return [];
   }
 
-  const totalValue = items.reduce((sum, item) => sum + item.value, 0);
-  
-  const layOutRow = (rowItems: Item[], x: number, y: number, width: number, height: number): [Rect[], {x: number, y: number, width: number, height: number}] => {
-    const rowValue = rowItems.reduce((sum, item) => sum + item.value, 0);
-    const isHorizontal = width > height;
-    const rowSize = (rowValue / totalValue) * (isHorizontal ? height : width);
-
-    const rects: Rect[] = [];
-    let currentPos = isHorizontal ? x : y;
-    
-    for (const item of rowItems) {
-      const itemSize = (item.value / rowValue) * (isHorizontal ? width : height);
-      if (isHorizontal) {
-        rects.push({ x: currentPos, y, width: itemSize, height: rowSize, item });
-        currentPos += itemSize;
-      } else {
-        rects.push({ x, y: currentPos, width: rowSize, height: itemSize, item });
-        currentPos += itemSize;
-      }
-    }
-
-    const remainingRect = isHorizontal 
-      ? { x, y: y + rowSize, width, height: height - rowSize }
-      : { x: x + rowSize, y, width: width - rowSize, height };
-
-    return [rects, remainingRect];
-  };
-
-  let i = 1;
-  while(i < items.length) {
-    // This is a simplified squarify - just splitting in half which is good enough for small N
-    i++;
+  if (items.length === 1) {
+    return [{ ...rect, item: items[0] }];
   }
+  
+  const totalValue = items.reduce((sum, item) => sum + item.value, 0);
+
   const mid = Math.ceil(items.length / 2);
   const firstHalf = items.slice(0, mid);
   const secondHalf = items.slice(mid);
   
   const firstHalfValue = firstHalf.reduce((sum, item) => sum + item.value, 0);
-  const secondHalfValue = secondHalf.reduce((sum, item) => sum + item.value, 0);
   
-  const ratio = firstHalfValue / (firstHalfValue + secondHalfValue);
+  const ratio = firstHalfValue / totalValue;
   
   let rect1, rect2;
   if (rect.width > rect.height) {
