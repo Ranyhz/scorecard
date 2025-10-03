@@ -2,8 +2,8 @@ import type { LucideIcon } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 interface PageHeaderProps {
-  title: string;
-  subtitle?: string;
+  title: React.ReactNode;
+  subtitle?: React.ReactNode;
   icon?: LucideIcon;
   className?: string;
   children?: React.ReactNode;
@@ -19,7 +19,7 @@ export default function PageHeader({ title, subtitle, icon: Icon, className, chi
         </div>
         {children && <div className="mt-4 sm:mt-0">{children}</div>}
       </div>
-      {subtitle && <p className="mt-2 text-muted-foreground max-w-2xl">{subtitle}</p>}
+      {subtitle && <div className="mt-2 text-muted-foreground max-w-2xl">{subtitle}</div>}
     </div>
   );
 }
