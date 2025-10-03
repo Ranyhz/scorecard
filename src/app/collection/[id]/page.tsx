@@ -65,6 +65,20 @@ export default function HoldingDetailPage({ params }: { params: { id: string } }
           </CardContent>
         </Card>
 
+        <Card className="shadow-neu-inset dark:shadow-neu-dark-inset border-none bg-transparent">
+          <CardHeader>
+            <CardTitle>Attributes</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 text-sm">
+                {Object.entries(company.attributes).map(([key, value]) => (
+                    <MetricItem key={key} label={key} value={value} />
+                ))}
+            </div>
+          </CardContent>
+        </Card>
+
+
         <div className="text-center">
             <Button asChild size="lg" className="shadow-neu dark:shadow-neu-dark hover:shadow-neu-pressed hover:dark:shadow-neu-dark-pressed">
                 <Link href={`/collection/${company.id}/thesis`}>

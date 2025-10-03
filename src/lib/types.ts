@@ -27,6 +27,10 @@ export type ScorecardData = {
   categories: ScorecardCategory[];
 };
 
+export type CompanyAttributes = {
+  [key: string]: string;
+};
+
 export type Company = {
   id: string;
   ticker: string;
@@ -37,4 +41,5 @@ export type Company = {
   investmentThesis: string;
   businessLines: BusinessLine[];
   scorecardData: ScorecardData;
+  attributes: CompanyAttributes;
 };
