@@ -2,20 +2,20 @@
   "ticker": "DDOG",
   "companyName": "Datadog, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+2.40%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "ARR",
+    "growthDriver": "Observability platform",
+    "competitiveAdvantage": "Best UX",
+    "relativePosition": "Monitoring leader",
+    "quantifiedPosition": "29K+ customers"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "79.90%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "8.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "26",
+      "quarterlyRevenueGrowthYOY": "28%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

@@ -2,20 +2,20 @@
   "ticker": "CELH",
   "companyName": "Celsius Holdings, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+3.70%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Total Revenue & Case Volume",
-    "growthDriver": "Securing prime placement on store shelves and expanding distribution in convenience stores (C-Stores).",
-    "competitiveAdvantage": "A differentiated market position focused on novel flavor profiles and a strict zero-sugar formulation.",
-    "relativePosition": "Recognized as the fastest-growing brand in the highly competitive energy drink category.",
-    "quantifiedPosition": "Holds an estimated 15% market share of the total US energy drink market (2024 est.)."
+    "firstPrincipleMetric": "Case Volume",
+    "growthDriver": "Flavor innovation",
+    "competitiveAdvantage": "Pepsi distribution",
+    "relativePosition": "#3 energy",
+    "quantifiedPosition": "12% market"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "45.40%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "18.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "87%",
+      "quarterlyRevenueGrowthYOY": "24%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

@@ -2,15 +2,15 @@
   "ticker": "FICO",
   "companyName": "Fair Isaac Corporation",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+2.20%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "10B+ Scores",
+    "growthDriver": "AI foundation model",
+    "competitiveAdvantage": "Credit standard",
+    "relativePosition": "90% lenders",
+    "quantifiedPosition": "10B+ scores"
   },
   "scorecardData": {
     "profitability": {

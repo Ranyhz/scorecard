@@ -2,20 +2,20 @@
   "ticker": "TOST",
   "companyName": "Toast, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "-0.90%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "GPV",
+    "growthDriver": "Restaurant platform",
+    "competitiveAdvantage": "Deep integration",
+    "relativePosition": "Restaurant leader",
+    "quantifiedPosition": "120K+ locations"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "26.60%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "-2.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "19",
+      "quarterlyRevenueGrowthYOY": "21%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

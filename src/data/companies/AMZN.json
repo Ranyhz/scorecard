@@ -2,20 +2,20 @@
   "ticker": "AMZN",
   "companyName": "Amazon.com, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "-0.30%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "AWS Revenue Growth & OP Margin",
-    "growthDriver": "Securing high-margin contracts for large-scale Generative AI workloads.",
-    "competitiveAdvantage": "Leveraging proprietary, cost-optimized silicon (Trainium/Inferentia) for AI training and inference.",
-    "relativePosition": "Maintains the dominant, #1 global position in the Public Cloud infrastructure market.",
-    "quantifiedPosition": "32% overall market share, generating an annualized revenue run-rate of $105B (2024)."
+    "firstPrincipleMetric": "AWS Revenue",
+    "growthDriver": "AWS dominance",
+    "competitiveAdvantage": "Logistics and AWS",
+    "relativePosition": "#1 e-commerce",
+    "quantifiedPosition": "32% cloud share"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "48.80%",
-      "operatingMargin": "30%",
+      "operatingMargin": "8.2%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "17%",
+      "quarterlyRevenueGrowthYOY": "11%",
       "quarterlyEarningsGrowthYOY": "25%"
     },
     "valuation": {
@@ -42,7 +42,7 @@
     }
   },
   "extendedMetrics": {
-    "fcfYieldPct": "2.10%",
+    "fcfYieldPct": "2.1",
     "nextYearRevenueGrowthPct": "10-15",
     "subscriptionRevenuePct": "~7%",
     "marketingAndSalesPct": "~15%",

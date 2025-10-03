@@ -2,20 +2,20 @@
   "ticker": "AXON",
   "companyName": "Axon Enterprise",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+3.20%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "Cloud ARR",
+    "growthDriver": "Beyond law enforcement",
+    "competitiveAdvantage": "Mission-critical",
+    "relativePosition": "#1 body cameras",
+    "quantifiedPosition": "18K+ agencies"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "60.50%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "18.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "29",
+      "quarterlyRevenueGrowthYOY": "32%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

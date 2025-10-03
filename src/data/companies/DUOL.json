@@ -2,20 +2,20 @@
   "ticker": "DUOL",
   "companyName": "Duolingo, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+2.80%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "8M+ Subscribers",
+    "growthDriver": "AI learning",
+    "competitiveAdvantage": "Gamified platform",
+    "relativePosition": "#1 language",
+    "quantifiedPosition": "1M chess DAU"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "72.00%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "22.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "39.5",
+      "quarterlyRevenueGrowthYOY": "41%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

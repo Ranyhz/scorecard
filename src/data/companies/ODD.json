@@ -2,20 +2,20 @@
   "ticker": "ODD",
   "companyName": "Oddity Tech",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+0.80%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "Customers",
+    "growthDriver": "AI personalization",
+    "competitiveAdvantage": "Data-driven",
+    "relativePosition": "AI beauty leader",
+    "quantifiedPosition": "3M+ assessments"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "72.90%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "15.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "15.9",
+      "quarterlyRevenueGrowthYOY": "17%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {
@@ -42,7 +42,7 @@
     }
   },
   "extendedMetrics": {
-    "fcfYieldPct": "3",
+    "fcfYieldPct": "3.0",
     "nextYearRevenueGrowthPct": "15.9",
     "subscriptionRevenuePct": "~0%",
     "marketingAndSalesPct": "~40-45%",

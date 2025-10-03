@@ -2,20 +2,20 @@
   "ticker": "ADBE",
   "companyName": "Adobe Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+0.40%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Annual Recurring Revenue (ARR)",
-    "growthDriver": "Driving user upgrades to higher tiers and integrating Generative AI features (Firefly).",
-    "competitiveAdvantage": "Unquestionable position as the industry standard, enforced by proprietary file formats and deep professional training.",
-    "relativePosition": "The dominant #1 software provider for professional creative workflows (e.g., Photoshop, Illustrator).",
-    "quantifiedPosition": "Generates over $12B in Annual Recurring Revenue (ARR) from Digital Media subscriptions (2024)."
+    "firstPrincipleMetric": "Creative Cloud ARR",
+    "growthDriver": "Firefly AI",
+    "competitiveAdvantage": "Industry-standard",
+    "relativePosition": "#1 creative",
+    "quantifiedPosition": "75%+ market"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "89.10%",
-      "operatingMargin": "36%",
+      "operatingMargin": "38.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "11%",
+      "quarterlyRevenueGrowthYOY": "12%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

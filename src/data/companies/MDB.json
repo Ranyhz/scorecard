@@ -2,20 +2,20 @@
   "ticker": "MDB",
   "companyName": "MongoDB, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "-1.20%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "Atlas Revenue",
+    "growthDriver": "Cloud database",
+    "competitiveAdvantage": "Document database",
+    "relativePosition": "Popular NoSQL",
+    "quantifiedPosition": "50M+ downloads"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "72.30%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "5.2%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "17",
+      "quarterlyRevenueGrowthYOY": "18%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

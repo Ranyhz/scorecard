@@ -2,20 +2,20 @@
   "ticker": "MSCI",
   "companyName": "MSCI Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+0.20%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "Assets Tracking",
+    "growthDriver": "ESG data",
+    "competitiveAdvantage": "Critical indices",
+    "relativePosition": "Index leader",
+    "quantifiedPosition": "$16T+ benchmarked"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "82.20%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "58.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "9.1",
+      "quarterlyRevenueGrowthYOY": "10%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {
@@ -42,7 +42,7 @@
     }
   },
   "extendedMetrics": {
-    "fcfYieldPct": "3",
+    "fcfYieldPct": "3.0",
     "nextYearRevenueGrowthPct": "9.1",
     "subscriptionRevenuePct": "~98%",
     "marketingAndSalesPct": "~10%",

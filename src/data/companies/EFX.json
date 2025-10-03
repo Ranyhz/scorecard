@@ -2,20 +2,20 @@
   "ticker": "EFX",
   "companyName": "Equifax Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "-0.40%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "Data Assets",
+    "growthDriver": "AI fraud prevention",
+    "competitiveAdvantage": "Credit bureau",
+    "relativePosition": "1 of 3 bureaus",
+    "quantifiedPosition": "800M+ consumers"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "56.70%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "22.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "6.9",
+      "quarterlyRevenueGrowthYOY": "7%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

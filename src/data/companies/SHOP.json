@@ -2,20 +2,20 @@
   "ticker": "SHOP",
   "companyName": "Shopify Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "-0.80%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Gross Payments Volume (GPV)",
-    "growthDriver": "Expanding payment processing (Shop Pay) and logistics services (Shopify Fulfillment).",
-    "competitiveAdvantage": "Seamless integration of native payments, fulfillment, and business financing solutions.",
-    "relativePosition": "Ranks second in total commerce processing volume among non-bank providers, after PayPal.",
-    "quantifiedPosition": "Processed $235B in Gross Payments Volume (GPV) across its platform (2024)."
+    "firstPrincipleMetric": "GMV & MRR",
+    "growthDriver": "Commerce infrastructure",
+    "competitiveAdvantage": "All-in-one platform",
+    "relativePosition": "#2 e-commerce",
+    "quantifiedPosition": "4M+ merchants"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "57.00%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "12.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "15%",
+      "quarterlyRevenueGrowthYOY": "18%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {
@@ -42,7 +42,7 @@
     }
   },
   "extendedMetrics": {
-    "fcfYieldPct": "1.90%",
+    "fcfYieldPct": "1.9",
     "nextYearRevenueGrowthPct": "15-20",
     "subscriptionRevenuePct": "~25-30%",
     "marketingAndSalesPct": "~20-25%",

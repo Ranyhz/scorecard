@@ -2,20 +2,20 @@
   "ticker": "FOUR",
   "companyName": "Shift4 Payments",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+1.30%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "Payment Volume",
+    "growthDriver": "Integrated payments",
+    "competitiveAdvantage": "End-to-end",
+    "relativePosition": "Fast-growing",
+    "quantifiedPosition": "$175B+ processed"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "30.60%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "18.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "21",
+      "quarterlyRevenueGrowthYOY": "23%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

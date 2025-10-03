@@ -2,20 +2,20 @@
   "ticker": "DASH",
   "companyName": "DoorDash, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "-1.50%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "MAU",
+    "growthDriver": "Autonomous robots",
+    "competitiveAdvantage": "Largest network",
+    "relativePosition": "#1 US delivery",
+    "quantifiedPosition": "65% share"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "51.00%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "4.8%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "25",
+      "quarterlyRevenueGrowthYOY": "27%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

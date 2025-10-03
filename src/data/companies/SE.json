@@ -2,20 +2,20 @@
   "ticker": "SE",
   "companyName": "Sea Limited",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+1.90%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "Gross Orders",
+    "growthDriver": "E-commerce SEA",
+    "competitiveAdvantage": "Integrated ecosystem",
+    "relativePosition": "#1 SEA",
+    "quantifiedPosition": "9B orders"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "42.10%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "2.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "20.4",
+      "quarterlyRevenueGrowthYOY": "22%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {
@@ -42,7 +42,7 @@
     }
   },
   "extendedMetrics": {
-    "fcfYieldPct": "4",
+    "fcfYieldPct": "4.0",
     "nextYearRevenueGrowthPct": "20.4",
     "subscriptionRevenuePct": "N/A",
     "marketingAndSalesPct": ">50%",

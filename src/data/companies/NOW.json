@@ -2,20 +2,20 @@
   "ticker": "NOW",
   "companyName": "ServiceNow, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+0.50%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Rev, cRPO",
-    "growthDriver": "Recurring enterprise demand",
-    "competitiveAdvantage": "Integrated platform + AI capabilities",
-    "relativePosition": "Leader in enterprise workﬂow SaaS",
-    "quantifiedPosition": "$3,005M subscription rev in Q1 2025 (19% YoY)"
+    "firstPrincipleMetric": "ACV",
+    "growthDriver": "AI workflow",
+    "competitiveAdvantage": "Mission-critical",
+    "relativePosition": "IT Service leader",
+    "quantifiedPosition": "125% retention"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "78.50%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "24.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "18-20",
+      "quarterlyRevenueGrowthYOY": "21%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {
@@ -42,7 +42,7 @@
     }
   },
   "extendedMetrics": {
-    "fcfYieldPct": "2",
+    "fcfYieldPct": "2.0",
     "nextYearRevenueGrowthPct": "18-20",
     "subscriptionRevenuePct": "~98%",
     "marketingAndSalesPct": "~25-30%",

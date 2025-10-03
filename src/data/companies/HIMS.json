@@ -2,20 +2,20 @@
   "ticker": "HIMS",
   "companyName": "Hims & Hers Health, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+2.30%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "# of Subscribers",
-    "growthDriver": "Leveraging scale and brand awareness to fuel customer acquisition flywheel.",
-    "competitiveAdvantage": "High brand trust combined with integrated, owned-and-operated pharmacy fulfillment.",
-    "relativePosition": "Dominant market leader in the U.S. Direct-to-Consumer telehealth space.",
-    "quantifiedPosition": "Reached 1.7M+ total subscribers as of Q2 2025."
+    "firstPrincipleMetric": "Subscription Customers",
+    "growthDriver": "GLP-1 and international expansion",
+    "competitiveAdvantage": "D2C telehealth lower costs",
+    "relativePosition": "Leading D2C telehealth",
+    "quantifiedPosition": "95% subscription"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "76.20%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "8.5%",
       "netProfitMargin": "2%"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "45%",
+      "quarterlyRevenueGrowthYOY": "42%",
       "quarterlyEarningsGrowthYOY": "40%"
     },
     "valuation": {
@@ -42,7 +42,7 @@
     }
   },
   "extendedMetrics": {
-    "fcfYieldPct": "5.80%",
+    "fcfYieldPct": "5.8",
     "nextYearRevenueGrowthPct": "25-30",
     "subscriptionRevenuePct": "~95%",
     "marketingAndSalesPct": "~65-70%",

@@ -2,20 +2,20 @@
   "ticker": "OKTA",
   "companyName": "Okta, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "-1.80%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Dollar-Based Net Retention Rate (DBNRR)",
-    "growthDriver": "Initial client acquisition (land) followed by upselling new identity products (expand).",
-    "competitiveAdvantage": "The widest ecosystem of pre-built integrations, making it highly flexible and sticky for enterprises.",
-    "relativePosition": "The leading pure-play, vendor-neutral provider of cloud-based identity solutions.",
-    "quantifiedPosition": "Serves over 15,000 enterprise customers, with a 115% Dollar-Based Net Retention Rate (2024)."
+    "firstPrincipleMetric": "ARR",
+    "growthDriver": "Identity management",
+    "competitiveAdvantage": "Independent IAM",
+    "relativePosition": "IAM leader",
+    "quantifiedPosition": "19K+ customers"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "76.90%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "-2.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "111%",
+      "quarterlyRevenueGrowthYOY": "15%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

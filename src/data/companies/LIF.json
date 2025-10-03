@@ -2,20 +2,20 @@
   "ticker": "LIF",
   "companyName": "Life360, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+1.40%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "66M MAU",
+    "growthDriver": "AI safety analytics",
+    "competitiveAdvantage": "Network effects",
+    "relativePosition": "Family safety leader",
+    "quantifiedPosition": "1.8M+ circles"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "77.10%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "12.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "16",
+      "quarterlyRevenueGrowthYOY": "17%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

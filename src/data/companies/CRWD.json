@@ -2,20 +2,20 @@
   "ticker": "CRWD",
   "companyName": "CrowdStrike Holdings",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+1.90%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "95% Subscription",
+    "growthDriver": "AI threat detection",
+    "competitiveAdvantage": "Cloud-native",
+    "relativePosition": "Cybersecurity leader",
+    "quantifiedPosition": "120%+ retention"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "74.50%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "12.8%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "33",
+      "quarterlyRevenueGrowthYOY": "35%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {
@@ -42,7 +42,7 @@
     }
   },
   "extendedMetrics": {
-    "fcfYieldPct": "1",
+    "fcfYieldPct": "1.0",
     "nextYearRevenueGrowthPct": "33",
     "subscriptionRevenuePct": "~95%",
     "marketingAndSalesPct": "~45-50%",

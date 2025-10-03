@@ -2,20 +2,20 @@
   "ticker": "CRM",
   "companyName": "Salesforce Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+1.20%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Annual Recurring Revenue (ARR)",
-    "growthDriver": "Integrating advanced AI to automate sales workflows and improve sales team efficiency.",
-    "competitiveAdvantage": "Decades-long legacy as the original and entrenched category leader in Customer Relationship Management (CRM).",
-    "relativePosition": "Maintains the dominant #1 market share position in the global CRM software market.",
-    "quantifiedPosition": "Holds approximately 23% of the total CRM market share, generating $34B in annual revenue (2024)."
+    "firstPrincipleMetric": "ARR",
+    "growthDriver": "AI-powered CRM",
+    "competitiveAdvantage": "Comprehensive CRM",
+    "relativePosition": "#1 CRM",
+    "quantifiedPosition": "23% market"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "76.20%",
-      "operatingMargin": "31%",
+      "operatingMargin": "18.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "11%",
+      "quarterlyRevenueGrowthYOY": "9%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {
@@ -42,7 +42,7 @@
     }
   },
   "extendedMetrics": {
-    "fcfYieldPct": "4.10%",
+    "fcfYieldPct": "4.1",
     "nextYearRevenueGrowthPct": "8-10",
     "subscriptionRevenuePct": ">90%",
     "marketingAndSalesPct": "~40-45%",

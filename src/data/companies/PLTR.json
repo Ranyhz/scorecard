@@ -2,20 +2,20 @@
   "ticker": "PLTR",
   "companyName": "Palantir Technologies",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+4.10%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "AI Platform",
+    "growthDriver": "Commercial AI adoption",
+    "competitiveAdvantage": "Government ties",
+    "relativePosition": "Data analytics leader",
+    "quantifiedPosition": "40% growth"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "81.30%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "16.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "30-50",
+      "quarterlyRevenueGrowthYOY": "42%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

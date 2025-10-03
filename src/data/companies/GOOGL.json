@@ -2,20 +2,20 @@
   "ticker": "GOOGL",
   "companyName": "Alphabet Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+0.90%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Search Advertising Revenue",
-    "growthDriver": "Integrating Generative AI to improve search results and monetize new ad formats.",
-    "competitiveAdvantage": "Vast, proprietary intent data derived from decades of user search history.",
-    "relativePosition": "Undisputed #1 global market leader in online search and search advertising.",
-    "quantifiedPosition": "Maintains 90%+ global search market share, generating $175B+ in annual ad revenue (2024)."
+    "firstPrincipleMetric": "91% Search Share",
+    "growthDriver": "AI and Cloud",
+    "competitiveAdvantage": "Search monopoly",
+    "relativePosition": "90%+ search",
+    "quantifiedPosition": "91% share"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "58.90%",
-      "operatingMargin": "28%",
+      "operatingMargin": "28.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "0.08"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "26%",
+      "quarterlyRevenueGrowthYOY": "12%",
       "quarterlyEarningsGrowthYOY": "11%"
     },
     "valuation": {
@@ -42,7 +42,7 @@
     }
   },
   "extendedMetrics": {
-    "fcfYieldPct": "3.20%",
+    "fcfYieldPct": "3.2",
     "nextYearRevenueGrowthPct": "10-15",
     "subscriptionRevenuePct": "<10%",
     "marketingAndSalesPct": "~12-15%",

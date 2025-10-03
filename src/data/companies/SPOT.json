@@ -2,20 +2,20 @@
   "ticker": "SPOT",
   "companyName": "Spotify Tech.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+0.70%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "640M MAU",
+    "growthDriver": "Podcast monetization",
+    "competitiveAdvantage": "Discovery algorithms",
+    "relativePosition": "#1 streaming",
+    "quantifiedPosition": "250M+ premium"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "27.60%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "1.8%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "15",
+      "quarterlyRevenueGrowthYOY": "16%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

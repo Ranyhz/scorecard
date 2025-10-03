@@ -2,20 +2,20 @@
   "ticker": "BRZE",
   "companyName": "Braze, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+1.60%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "Retention",
+    "growthDriver": "AI engagement",
+    "competitiveAdvantage": "Multi-channel",
+    "relativePosition": "Engagement leader",
+    "quantifiedPosition": "2K+ customers"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "68.80%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "2.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "22",
+      "quarterlyRevenueGrowthYOY": "24%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

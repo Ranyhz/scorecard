@@ -2,20 +2,20 @@
   "ticker": "ZETA",
   "companyName": "Zeta Global",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+0.90%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Total number of large, high-value clients using the full platform.",
-    "growthDriver": "Securing initial land deals and successfully expanding services and spend within existing clients.",
-    "competitiveAdvantage": "Uniquely proprietary data assets and AI models for consumer identification and marketing personalization.",
-    "relativePosition": "Occupies a specialized niche compared to giant, broad Customer Relationship Management (CRM) competitors.",
-    "quantifiedPosition": "Serves approximately 500 scaled, high-value enterprise clients (2024)."
+    "firstPrincipleMetric": "Data Records",
+    "growthDriver": "Cookieless identity",
+    "competitiveAdvantage": "2.4B identities",
+    "relativePosition": "Marketing cloud",
+    "quantifiedPosition": "2.4B profiles"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "60.90%",
-      "operatingMargin": "18%",
+      "operatingMargin": "12.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "24%",
+      "quarterlyRevenueGrowthYOY": "22%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

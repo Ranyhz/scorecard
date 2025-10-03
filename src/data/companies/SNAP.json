@@ -2,20 +2,20 @@
   "ticker": "SNAP",
   "companyName": "Snap Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "-3.10%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Ad revenue, ARPU",
-    "growthDriver": "Ad formats + targeting",
-    "competitiveAdvantage": "Engaged user base, AR/AI features",
-    "relativePosition": "Major social ad player vs Meta / TikTok",
-    "quantifiedPosition": "$1,345M revenue in Q2 2025 (+9% YoY)"
+    "firstPrincipleMetric": "430M DAU",
+    "growthDriver": "AR innovation",
+    "competitiveAdvantage": "Camera-first",
+    "relativePosition": "#3 social",
+    "quantifiedPosition": "430M users"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "51.00%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "-15.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "9",
+      "quarterlyRevenueGrowthYOY": "10%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

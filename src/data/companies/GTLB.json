@@ -2,20 +2,20 @@
   "ticker": "GTLB",
   "companyName": "GitLab Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+1.80%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "Ultimate Users",
+    "growthDriver": "Single DevSecOps",
+    "competitiveAdvantage": "All-in-one",
+    "relativePosition": "DevOps leader",
+    "quantifiedPosition": "30M+ users"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "88.50%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "-8.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "25",
+      "quarterlyRevenueGrowthYOY": "28%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

@@ -2,20 +2,20 @@
   "ticker": "UBER",
   "companyName": "Uber Technologies",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+1.70%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Gross Bookings Value (GMV), total number of trips, and the commission percentage (Take Rate).",
-    "growthDriver": "Amplifying scale advantages and leveraging strong supply/demand network effects.",
-    "competitiveAdvantage": "Unmatched operational density in major urban areas combined with strong consumer brand recognition.",
-    "relativePosition": "The undisputed #1 market leader in global ride-share services.",
-    "quantifiedPosition": "Processes over 2.6 billion total trips per quarter globally (2024)."
+    "firstPrincipleMetric": "MAPCs",
+    "growthDriver": "Mobility and delivery",
+    "competitiveAdvantage": "Global liquidity",
+    "relativePosition": "#1 rideshare",
+    "quantifiedPosition": "156M users"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "33.90%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "4.8%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "20%",
+      "quarterlyRevenueGrowthYOY": "19%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

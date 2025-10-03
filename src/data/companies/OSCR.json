@@ -2,20 +2,20 @@
   "ticker": "OSCR",
   "companyName": "Oscar Health",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "-2.10%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "Members",
+    "growthDriver": "Tech insurance",
+    "competitiveAdvantage": "Better engagement",
+    "relativePosition": "Tech insurer",
+    "quantifiedPosition": "1.6M+ members"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "10.90%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "-2.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "12",
+      "quarterlyRevenueGrowthYOY": "13%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

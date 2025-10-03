@@ -2,20 +2,20 @@
   "ticker": "SPGI",
   "companyName": "S&P Global Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+0.30%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Total revenue and operating profit margins for the Ratings division.",
-    "growthDriver": "Capitalizing on high volumes of global debt and bond issuance by governments and corporations.",
-    "competitiveAdvantage": "Part of a long-standing oligopoly structure with a highly trusted and globally recognized reputation.",
-    "relativePosition": "The #1 recognized Global Credit Ratings agency in the world.",
-    "quantifiedPosition": "Estimated to hold approximately 45% of the global credit ratings market share."
+    "firstPrincipleMetric": "Subscription Revenue",
+    "growthDriver": "Financial infrastructure",
+    "competitiveAdvantage": "Ratings oligopoly",
+    "relativePosition": "Co-leader",
+    "quantifiedPosition": "$16T tracks"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "69.50%",
-      "operatingMargin": "45%",
+      "operatingMargin": "52.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "8%",
+      "quarterlyRevenueGrowthYOY": "6%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

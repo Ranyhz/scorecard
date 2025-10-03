@@ -2,20 +2,20 @@
   "ticker": "ELF",
   "companyName": "e.l.f. Beauty, Inc.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+1.80%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Total Revenue",
-    "growthDriver": "Maintaining high product inventory turnover and speed-to-market (velocity).",
-    "competitiveAdvantage": "Effective market disruptor by providing superior value at an accessible price point.",
-    "relativePosition": "Achieved the #3 ranking in the highly competitive U.S. mass market beauty category.",
-    "quantifiedPosition": "Holds approximately 10% market share in the U.S. mass beauty segment (2024)."
+    "firstPrincipleMetric": "Market Share",
+    "growthDriver": "Gen-Z brand",
+    "competitiveAdvantage": "TikTok marketing",
+    "relativePosition": "#4 cosmetics",
+    "quantifiedPosition": "12% market"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "69.40%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "22.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "76%",
+      "quarterlyRevenueGrowthYOY": "19%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {
@@ -42,7 +42,7 @@
     }
   },
   "extendedMetrics": {
-    "fcfYieldPct": "2.70%",
+    "fcfYieldPct": "2.7",
     "nextYearRevenueGrowthPct": "15-20",
     "subscriptionRevenuePct": "~0%",
     "marketingAndSalesPct": "~25-30%",

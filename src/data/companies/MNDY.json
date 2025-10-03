@@ -2,20 +2,20 @@
   "ticker": "MNDY",
   "companyName": "monday.com Ltd.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+2.10%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "Customers",
+    "growthDriver": "Low-code platform",
+    "competitiveAdvantage": "Viral adoption",
+    "relativePosition": "Work OS leader",
+    "quantifiedPosition": "225K+ customers"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "89.90%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "12.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "24-27",
+      "quarterlyRevenueGrowthYOY": "26%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

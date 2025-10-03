@@ -2,20 +2,20 @@
   "ticker": "NU",
   "companyName": "Nu Holdings",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+2.60%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "Customers",
+    "growthDriver": "Digital banking",
+    "competitiveAdvantage": "Mobile-first",
+    "relativePosition": "Largest neobank",
+    "quantifiedPosition": "110M+ customers"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "38.60%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "18.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "29-31",
+      "quarterlyRevenueGrowthYOY": "32%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {
@@ -42,7 +42,7 @@
     }
   },
   "extendedMetrics": {
-    "fcfYieldPct": "5",
+    "fcfYieldPct": "5.0",
     "nextYearRevenueGrowthPct": "29-31",
     "subscriptionRevenuePct": "100%",
     "marketingAndSalesPct": "~10%",

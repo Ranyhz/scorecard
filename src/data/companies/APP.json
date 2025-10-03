@@ -2,20 +2,20 @@
   "ticker": "APP",
   "companyName": "AppLovin Corp.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+5.20%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "58% Growth",
+    "growthDriver": "AI advertising",
+    "competitiveAdvantage": "Proprietary AI",
+    "relativePosition": "Mobile leader",
+    "quantifiedPosition": "58% growth"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "79.30%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "42.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "58.4",
+      "quarterlyRevenueGrowthYOY": "62%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

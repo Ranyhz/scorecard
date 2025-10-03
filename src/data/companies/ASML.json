@@ -2,20 +2,20 @@
   "ticker": "ASML",
   "companyName": "ASML Holding N.V.",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "+0.60%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "TBD",
-    "growthDriver": "TBD",
-    "competitiveAdvantage": "TBD",
-    "relativePosition": "TBD",
-    "quantifiedPosition": "TBD"
+    "firstPrincipleMetric": "EUV Monopoly",
+    "growthDriver": "Advanced chips",
+    "competitiveAdvantage": "Sole EUV provider",
+    "relativePosition": "EUV monopoly",
+    "quantifiedPosition": "100% EUV share"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "52.50%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "32.5%",
       "netProfitMargin": "TBD"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "15",
+      "quarterlyRevenueGrowthYOY": "17%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {

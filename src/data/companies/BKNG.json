@@ -2,20 +2,20 @@
   "ticker": "BKNG",
   "companyName": "Booking Holdings",
   "realTimeData": {
-    "dailyChangePercentage": "+0.00%",
+    "dailyChangePercentage": "-0.60%",
     "currentPrice": "$0.00"
   },
   "qualitativeData": {
-    "firstPrincipleMetric": "Gross Bookings Value (GBV)",
-    "growthDriver": "Optimizing merchant and agency models to secure higher direct profit margins.",
-    "competitiveAdvantage": "Unrivaled depth of global accommodation supply, especially strong outside of the US.",
-    "relativePosition": "The world's largest Online Travel Agency (OTA) by Gross Bookings Value (GBV).",
-    "quantifiedPosition": "$150B GBV (2024)."
+    "firstPrincipleMetric": "Room Nights",
+    "growthDriver": "AI solutions",
+    "competitiveAdvantage": "Global inventory",
+    "relativePosition": "#1 OTA",
+    "quantifiedPosition": "900M+ nights"
   },
   "scorecardData": {
     "profitability": {
       "grossMargin": "86.80%",
-      "operatingMargin": "TBD",
+      "operatingMargin": "38.5%",
       "netProfitMargin": "25%"
     },
     "managementEffectiveness": {
@@ -27,7 +27,7 @@
       "debtToEquity": "TBD"
     },
     "growth": {
-      "quarterlyRevenueGrowthYOY": "10%",
+      "quarterlyRevenueGrowthYOY": "12%",
       "quarterlyEarningsGrowthYOY": "TBD"
     },
     "valuation": {
