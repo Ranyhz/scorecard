@@ -1,3 +1,4 @@
+
 {
   "ticker": "HIMS",
   "companyName": "Hims & Hers Health, Inc.",
@@ -12,6 +13,30 @@
     "relativePosition": "Leading D2C telehealth",
     "quantifiedPosition": "95% subscription"
   },
+  "businessLines": [
+    {
+      "name": "Online Revenue",
+      "secSegment": "Online",
+      "keyMetrics": "Revenue, Subscribers, ARPU",
+      "isFirstPrinciple": true,
+      "growthDriver": "Personalization + New Categories",
+      "useCaseSolved": "D2C Telehealth & Wellness",
+      "advantage": "Brand + Lower-Cost Model",
+      "relativePosition": "Core of the business model",
+      "quantifiedPosition": "Accounts for vast majority of sales"
+    },
+    {
+      "name": "Wholesale Revenue",
+      "secSegment": "Wholesale",
+      "keyMetrics": "Partner Revenue",
+      "isFirstPrinciple": false,
+      "growthDriver": "Retail Partnerships",
+      "useCaseSolved": "Offline brand presence",
+      "advantage": "Extends market reach",
+      "relativePosition": "Smaller, supplemental channel",
+      "quantifiedPosition": "Minority of total revenue"
+    }
+  ],
   "scorecardData": {
     "profitability": {
       "grossMargin": "76.20%",
