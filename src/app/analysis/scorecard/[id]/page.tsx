@@ -29,13 +29,13 @@ export default function ScorecardPage({ params }: { params: { id: string } }) {
       setIsLoading(false);
     }
     loadData();
-  }, [params]);
+  }, [params.id]);
 
 
   if (isLoading || !company) {
     return (
       <div>
-        <PageHeader title={<Skeleton className="h-8 w-48" />} subtitle={<Skeleton className="h-6 w-20" />}>
+        <PageHeader title={<Skeleton className="h-8 w-48" />} subtitle={<div className="h-6 w-20"><Skeleton className="h-6 w-20" /></div>}>
           <div className="flex items-center gap-4">
             <Skeleton className="h-10 w-28" />
             <Skeleton className="h-10 w-10" />
